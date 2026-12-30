@@ -1,0 +1,22 @@
+[30/12/2026 15:43:26] : <---------------------------------------------------->
+[30/12/2026 15:43:26] : [Info] frmMain_Load()  -> 30/12/2026 15:43:26
+[30/12/2026 15:43:26] : [Info] Versão do leiaute -> 2.0
+[30/12/2026 15:43:26] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[30/12/2026 15:43:26] : [Warn] IniSystem(so.FolderLogoView) -> null
+[30/12/2026 15:43:26] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS01
+[30/12/2026 15:43:26] : [Info] IniciarServico() -> Service status : Running
+[30/12/2026 15:43:29] : [Info] SelectUser(user) db -> Admin
+[30/12/2026 15:43:29] : [Info] SelectUser(pws)  db -> Áäíéî
+[30/12/2026 15:43:29] : [Info] Login(pws) digitado -> 
+[30/12/2026 15:43:29] : [Info] Login() -> Senha incorreta ou usuário não encontrado.
+[30/12/2026 16:02:33] : <---------------------------------------------------->
+[30/12/2026 16:02:33] : [Info] frmMain_Load()  -> 30/12/2026 16:02:33
+[30/12/2026 16:02:33] : [Info] Versão do leiaute -> 2.0
+[30/12/2026 16:02:33] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[30/12/2026 16:02:33] : [Warn] IniSystem(so.FolderLogoView) -> null
+[30/12/2026 16:02:33] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS01
+[30/12/2026 16:02:33] : [Info] IniciarServico() -> Service status : Running
+[30/12/2026 16:02:35] : [Info] SelectUser(user) db -> Admin
+[30/12/2026 16:02:35] : [Info] SelectUser(pws)  db -> Áäíéî
+[30/12/2026 16:02:35] : [Info] Login(pws) digitado -> 
+[30/12/2026 16:02:35] : [Info] Login() -> Senha incorreta ou usuário não encontrado.

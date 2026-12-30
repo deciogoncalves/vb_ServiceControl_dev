@@ -1,0 +1,91 @@
+[08/08/2026 18:27:25] : <---------------------------------------------------->
+[08/08/2026 18:28:21] : [Info] frmMain_Load()  -> 08/08/2026 18:28:18
+[08/08/2026 18:28:22] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 18:28:22] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 18:28:23] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 18:28:23] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 18:28:24] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 18:31:24] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 18:31:24] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 18:31:24] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 18:31:25] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 18:31:25] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 18:41:00] : <---------------------------------------------------->
+[08/08/2026 18:41:00] : [Info] frmMain_Load()  -> 08/08/2026 18:41:00
+[08/08/2026 18:41:00] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 18:41:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 18:41:00] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 18:41:00] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 18:41:00] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 18:41:04] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 18:41:04] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 18:41:04] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 18:41:04] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 18:41:04] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 18:41:06] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[08/08/2026 18:41:07] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 580  -  Tempo de consulta 1437 ms
+[08/08/2026 20:30:24] : <---------------------------------------------------->
+[08/08/2026 20:30:24] : [Info] frmMain_Load()  -> 08/08/2026 20:30:24
+[08/08/2026 20:30:24] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 20:30:24] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 20:30:24] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 20:30:24] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 20:30:24] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 20:30:42] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 20:30:42] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 20:30:42] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 20:30:42] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 20:30:42] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 20:30:48] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[08/08/2026 20:30:50] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 580  -  Tempo de consulta 1755 ms
+[08/08/2026 20:34:45] : <---------------------------------------------------->
+[08/08/2026 20:34:45] : [Info] frmMain_Load()  -> 08/08/2026 20:34:45
+[08/08/2026 20:34:45] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 20:34:45] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 20:34:45] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 20:34:45] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 20:34:45] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 20:34:50] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 20:34:50] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 20:34:50] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 20:34:50] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 20:34:50] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 20:36:49] : <---------------------------------------------------->
+[08/08/2026 20:36:49] : [Info] frmMain_Load()  -> 08/08/2026 20:36:49
+[08/08/2026 20:36:49] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 20:36:49] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 20:36:49] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 20:36:49] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 20:36:49] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 20:36:52] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 20:36:52] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 20:36:52] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 20:36:52] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 20:36:52] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 20:38:03] : <---------------------------------------------------->
+[08/08/2026 20:38:03] : [Info] frmMain_Load()  -> 08/08/2026 20:38:03
+[08/08/2026 20:38:03] : [Info] Versão do leiaute -> 2.0
+[08/08/2026 20:38:03] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[08/08/2026 20:38:03] : [Warn] IniSystem(so.FolderLogoView) -> null
+[08/08/2026 20:38:03] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[08/08/2026 20:38:03] : [Info] IniciarServico() -> Service status : Running
+[08/08/2026 20:38:06] : [Info] SelectUser(user) db -> Admin
+[08/08/2026 20:38:06] : [Info] SelectUser(pws)  db -> Áäíéî
+[08/08/2026 20:38:06] : [Info] Login(pws) digitado -> Áäíéî
+[08/08/2026 20:38:06] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[08/08/2026 20:38:06] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[08/08/2026 20:38:27] : [Erro] (exception) frmWebCam.btnSalvar_Click(1) -> Referência de objeto não definida para uma instância de um objeto.

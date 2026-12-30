@@ -1,0 +1,351 @@
+[2026-07-26 00:02:22] : <---------------------------------------------------->
+[2026-07-26 00:02:22] : [Info] frmMain_Load()  -> 2026-07-26 00:02:22
+[2026-07-26 00:02:22] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:02:22] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:02:22] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:02:28] : ----------------------------------------------------------
+[2026-07-26 00:02:28] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:02:28] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:02:28] : [Info] Login() - > Senha Correta
+[2026-07-26 00:02:28] : -----------------------------------------------------------
+[2026-07-26 00:02:28] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:02:28] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:17:46] : <---------------------------------------------------->
+[2026-07-26 00:17:46] : [Info] frmMain_Load()  -> 2026-07-26 00:17:46
+[2026-07-26 00:17:46] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:17:46] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:17:46] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:17:52] : ----------------------------------------------------------
+[2026-07-26 00:17:52] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:17:52] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:17:52] : [Info] Login() - > Senha Correta
+[2026-07-26 00:17:52] : -----------------------------------------------------------
+[2026-07-26 00:17:53] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:17:53] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:19:25] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295094855217671' porque ele está sendo usado por outro processo.
+[2026-07-26 00:21:00] : <---------------------------------------------------->
+[2026-07-26 00:21:00] : [Info] frmMain_Load()  -> 2026-07-26 00:21:00
+[2026-07-26 00:21:01] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:21:01] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:21:01] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:21:07] : ----------------------------------------------------------
+[2026-07-26 00:21:08] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:21:08] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:21:08] : [Info] Login() - > Senha Correta
+[2026-07-26 00:21:08] : -----------------------------------------------------------
+[2026-07-26 00:21:08] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:21:08] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:24:19] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295096769432599' porque ele está sendo usado por outro processo.
+[2026-07-26 00:25:11] : <---------------------------------------------------->
+[2026-07-26 00:25:11] : [Info] frmMain_Load()  -> 2026-07-26 00:25:11
+[2026-07-26 00:25:11] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:25:11] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:25:11] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:25:16] : ----------------------------------------------------------
+[2026-07-26 00:25:16] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:25:16] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:25:16] : [Info] Login() - > Senha Correta
+[2026-07-26 00:25:16] : -----------------------------------------------------------
+[2026-07-26 00:25:16] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:25:16] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:27:57] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295099277055267' porque ele está sendo usado por outro processo.
+[2026-07-26 00:31:19] : <---------------------------------------------------->
+[2026-07-26 00:31:19] : [Info] frmMain_Load()  -> 2026-07-26 00:31:19
+[2026-07-26 00:31:19] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:31:19] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:31:19] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:31:23] : ----------------------------------------------------------
+[2026-07-26 00:31:24] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:31:24] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:31:24] : [Info] Login() - > Senha Correta
+[2026-07-26 00:31:24] : -----------------------------------------------------------
+[2026-07-26 00:31:24] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:31:24] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:33:07] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295102951312710' porque ele está sendo usado por outro processo.
+[2026-07-26 00:35:36] : <---------------------------------------------------->
+[2026-07-26 00:35:36] : [Info] frmMain_Load()  -> 2026-07-26 00:35:36
+[2026-07-26 00:35:36] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:35:36] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:35:36] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:35:41] : ----------------------------------------------------------
+[2026-07-26 00:35:41] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:35:41] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:35:41] : [Info] Login() - > Senha Correta
+[2026-07-26 00:35:41] : -----------------------------------------------------------
+[2026-07-26 00:35:41] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:35:41] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:37:05] : <---------------------------------------------------->
+[2026-07-26 00:37:05] : [Info] frmMain_Load()  -> 2026-07-26 00:37:05
+[2026-07-26 00:37:05] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 00:37:05] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 00:37:05] : [IniciarServico] -> Service status : Running
+[2026-07-26 00:37:10] : ----------------------------------------------------------
+[2026-07-26 00:37:10] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 00:37:10] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 00:37:10] : [Info] Login() - > Senha Correta
+[2026-07-26 00:37:10] : -----------------------------------------------------------
+[2026-07-26 00:37:10] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 00:37:10] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 00:37:33] : [Erro] SaveOS() -> Não selecionou nenhum cliente
+[2026-07-26 17:02:45] : <---------------------------------------------------->
+[2026-07-26 17:02:45] : [Info] frmMain_Load()  -> 2026-07-26 17:02:45
+[2026-07-26 17:02:46] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:02:46] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:02:46] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:02:50] : ----------------------------------------------------------
+[2026-07-26 17:02:50] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:02:50] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:02:50] : [Info] Login() - > Senha Correta
+[2026-07-26 17:02:50] : -----------------------------------------------------------
+[2026-07-26 17:02:50] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:02:50] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:09:10] : <---------------------------------------------------->
+[2026-07-26 17:09:10] : [Info] frmMain_Load()  -> 2026-07-26 17:09:10
+[2026-07-26 17:09:10] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:09:10] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:09:10] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:09:16] : ----------------------------------------------------------
+[2026-07-26 17:09:16] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:09:16] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:09:16] : [Info] Login() - > Senha Correta
+[2026-07-26 17:09:16] : -----------------------------------------------------------
+[2026-07-26 17:09:16] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:09:16] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:09:18] : [Erro] (exception) [GetEquipModelo() -> Incorrect syntax near the keyword 'From'.
+[2026-07-26 17:11:29] : <---------------------------------------------------->
+[2026-07-26 17:11:29] : [Info] frmMain_Load()  -> 2026-07-26 17:11:29
+[2026-07-26 17:11:29] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:11:29] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:11:29] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:11:34] : ----------------------------------------------------------
+[2026-07-26 17:11:34] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:11:34] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:11:34] : [Info] Login() - > Senha Correta
+[2026-07-26 17:11:34] : -----------------------------------------------------------
+[2026-07-26 17:11:34] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:11:34] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:11:36] : [Erro] (exception) [GetEquipModelo() -> Incorrect syntax near 'ModeloEquipamento'.
+SELECT DISTINCT * ModeloEquipamento From EquipamentoModelo
+[2026-07-26 17:12:49] : <---------------------------------------------------->
+[2026-07-26 17:12:49] : [Info] frmMain_Load()  -> 2026-07-26 17:12:49
+[2026-07-26 17:12:49] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:12:49] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:12:49] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:12:53] : ----------------------------------------------------------
+[2026-07-26 17:12:53] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:12:53] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:12:53] : [Info] Login() - > Senha Correta
+[2026-07-26 17:12:53] : -----------------------------------------------------------
+[2026-07-26 17:12:53] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:12:53] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:24:05] : <---------------------------------------------------->
+[2026-07-26 17:24:05] : [Info] frmMain_Load()  -> 2026-07-26 17:24:05
+[2026-07-26 17:24:05] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:24:05] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:24:05] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:24:11] : ----------------------------------------------------------
+[2026-07-26 17:24:11] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:24:12] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:24:12] : [Info] Login() - > Senha Correta
+[2026-07-26 17:24:12] : -----------------------------------------------------------
+[2026-07-26 17:24:12] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:24:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:26:58] : <---------------------------------------------------->
+[2026-07-26 17:26:58] : [Info] frmMain_Load()  -> 2026-07-26 17:26:58
+[2026-07-26 17:26:58] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:26:58] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:26:58] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:27:03] : ----------------------------------------------------------
+[2026-07-26 17:27:03] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:27:03] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:27:03] : [Info] Login() - > Senha Correta
+[2026-07-26 17:27:03] : -----------------------------------------------------------
+[2026-07-26 17:27:03] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:27:03] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:28:16] : <---------------------------------------------------->
+[2026-07-26 17:28:16] : [Info] frmMain_Load()  -> 2026-07-26 17:28:16
+[2026-07-26 17:28:16] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:28:16] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:28:16] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:28:21] : ----------------------------------------------------------
+[2026-07-26 17:28:21] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:28:21] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:28:21] : [Info] Login() - > Senha Correta
+[2026-07-26 17:28:21] : -----------------------------------------------------------
+[2026-07-26 17:28:21] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:28:21] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:34:00] : <---------------------------------------------------->
+[2026-07-26 17:34:00] : [Info] frmMain_Load()  -> 2026-07-26 17:34:00
+[2026-07-26 17:34:01] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:34:01] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:34:01] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:34:07] : ----------------------------------------------------------
+[2026-07-26 17:34:07] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:34:07] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:34:07] : [Info] Login() - > Senha Correta
+[2026-07-26 17:34:07] : -----------------------------------------------------------
+[2026-07-26 17:34:07] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:34:07] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:35:51] : <---------------------------------------------------->
+[2026-07-26 17:35:51] : [Info] frmMain_Load()  -> 2026-07-26 17:35:51
+[2026-07-26 17:35:51] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:35:51] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:35:51] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:35:56] : ----------------------------------------------------------
+[2026-07-26 17:35:56] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:35:56] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:35:56] : [Info] Login() - > Senha Correta
+[2026-07-26 17:35:56] : -----------------------------------------------------------
+[2026-07-26 17:35:56] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:35:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:39:43] : <---------------------------------------------------->
+[2026-07-26 17:39:43] : [Info] frmMain_Load()  -> 2026-07-26 17:39:43
+[2026-07-26 17:39:44] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:39:44] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:39:44] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:39:48] : ----------------------------------------------------------
+[2026-07-26 17:39:48] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:39:48] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:39:48] : [Info] Login() - > Senha Correta
+[2026-07-26 17:39:48] : -----------------------------------------------------------
+[2026-07-26 17:39:48] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:39:48] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 17:55:16] : <---------------------------------------------------->
+[2026-07-26 17:55:16] : [Info] frmMain_Load()  -> 2026-07-26 17:55:16
+[2026-07-26 17:55:16] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 17:55:16] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 17:55:16] : [IniciarServico] -> Service status : Running
+[2026-07-26 17:55:20] : ----------------------------------------------------------
+[2026-07-26 17:55:20] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 17:55:20] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 17:55:20] : [Info] Login() - > Senha Correta
+[2026-07-26 17:55:20] : -----------------------------------------------------------
+[2026-07-26 17:55:20] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 17:55:20] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:03:52] : <---------------------------------------------------->
+[2026-07-26 18:03:52] : [Info] frmMain_Load()  -> 2026-07-26 18:03:52
+[2026-07-26 18:03:52] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:03:53] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:03:53] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:03:57] : ----------------------------------------------------------
+[2026-07-26 18:03:57] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:03:57] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:03:57] : [Info] Login() - > Senha Correta
+[2026-07-26 18:03:57] : -----------------------------------------------------------
+[2026-07-26 18:03:57] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:03:57] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:06:12] : <---------------------------------------------------->
+[2026-07-26 18:06:12] : [Info] frmMain_Load()  -> 2026-07-26 18:06:12
+[2026-07-26 18:06:12] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:06:12] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:06:12] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:06:17] : ----------------------------------------------------------
+[2026-07-26 18:06:17] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:06:17] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:06:17] : [Info] Login() - > Senha Correta
+[2026-07-26 18:06:17] : -----------------------------------------------------------
+[2026-07-26 18:06:17] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:06:17] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:10:47] : <---------------------------------------------------->
+[2026-07-26 18:10:47] : [Info] frmMain_Load()  -> 2026-07-26 18:10:47
+[2026-07-26 18:10:47] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:10:47] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:10:47] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:10:51] : ----------------------------------------------------------
+[2026-07-26 18:10:51] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:10:51] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:10:51] : [Info] Login() - > Senha Correta
+[2026-07-26 18:10:51] : -----------------------------------------------------------
+[2026-07-26 18:10:51] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:10:51] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:19:02] : <---------------------------------------------------->
+[2026-07-26 18:19:02] : [Info] frmMain_Load()  -> 2026-07-26 18:19:02
+[2026-07-26 18:19:02] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:19:02] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:19:02] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:19:06] : ----------------------------------------------------------
+[2026-07-26 18:19:06] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:19:06] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:19:06] : [Info] Login() - > Senha Correta
+[2026-07-26 18:19:06] : -----------------------------------------------------------
+[2026-07-26 18:19:06] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:19:06] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:25:20] : <---------------------------------------------------->
+[2026-07-26 18:25:20] : [Info] frmMain_Load()  -> 2026-07-26 18:25:20
+[2026-07-26 18:25:20] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:25:20] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:25:20] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:25:29] : ----------------------------------------------------------
+[2026-07-26 18:25:29] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:25:29] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:25:29] : [Info] Login() - > Senha Correta
+[2026-07-26 18:25:29] : -----------------------------------------------------------
+[2026-07-26 18:25:29] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:25:29] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:39:38] : <---------------------------------------------------->
+[2026-07-26 18:39:38] : [Info] frmMain_Load()  -> 2026-07-26 18:39:38
+[2026-07-26 18:39:38] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:39:38] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:39:38] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:39:42] : ----------------------------------------------------------
+[2026-07-26 18:39:42] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:39:42] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:39:42] : [Info] Login() - > Senha Correta
+[2026-07-26 18:39:42] : -----------------------------------------------------------
+[2026-07-26 18:39:42] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:39:42] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 18:54:29] : <---------------------------------------------------->
+[2026-07-26 18:54:29] : [Info] frmMain_Load()  -> 2026-07-26 18:54:29
+[2026-07-26 18:54:29] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:54:29] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:54:29] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:54:49] : <---------------------------------------------------->
+[2026-07-26 18:54:49] : [Info] frmMain_Load()  -> 2026-07-26 18:54:49
+[2026-07-26 18:54:49] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 18:54:49] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 18:54:49] : [IniciarServico] -> Service status : Running
+[2026-07-26 18:54:54] : ----------------------------------------------------------
+[2026-07-26 18:54:54] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 18:54:54] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 18:54:54] : [Info] Login() - > Senha Correta
+[2026-07-26 18:54:54] : -----------------------------------------------------------
+[2026-07-26 18:54:54] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 18:54:55] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 19:04:41] : <---------------------------------------------------->
+[2026-07-26 19:04:41] : [Info] frmMain_Load()  -> 2026-07-26 19:04:41
+[2026-07-26 19:04:41] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 19:04:41] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 19:04:41] : [IniciarServico] -> Service status : Running
+[2026-07-26 19:04:46] : ----------------------------------------------------------
+[2026-07-26 19:04:46] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 19:04:46] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 19:04:46] : [Info] Login() - > Senha Correta
+[2026-07-26 19:04:46] : -----------------------------------------------------------
+[2026-07-26 19:04:46] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 19:04:46] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 19:05:53] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295770959898465' porque ele está sendo usado por outro processo.
+[2026-07-26 19:15:04] : <---------------------------------------------------->
+[2026-07-26 19:15:04] : [Info] frmMain_Load()  -> 2026-07-26 19:15:04
+[2026-07-26 19:15:04] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 19:15:04] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 19:15:04] : [IniciarServico] -> Service status : Running
+[2026-07-26 19:15:13] : ----------------------------------------------------------
+[2026-07-26 19:15:13] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 19:15:13] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 19:15:13] : [Info] Login() - > Senha Correta
+[2026-07-26 19:15:13] : -----------------------------------------------------------
+[2026-07-26 19:15:13] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 19:15:13] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 19:23:49] : <---------------------------------------------------->
+[2026-07-26 19:23:49] : [Info] frmMain_Load()  -> 2026-07-26 19:23:49
+[2026-07-26 19:23:49] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-26 19:23:49] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-26 19:23:49] : [IniciarServico] -> Service status : Running
+[2026-07-26 19:23:54] : ----------------------------------------------------------
+[2026-07-26 19:23:54] : [Info] SelectUser(pUser) -> Admin
+[2026-07-26 19:23:54] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-26 19:23:54] : [Info] Login() - > Senha Correta
+[2026-07-26 19:23:54] : -----------------------------------------------------------
+[2026-07-26 19:23:54] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-26 19:23:54] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-26 19:27:48] : [frmMain] (exception) Erro apaganto arquivos temporários -> O processo não pode acessar o arquivo '134295782485091134' porque ele está sendo usado por outro processo.

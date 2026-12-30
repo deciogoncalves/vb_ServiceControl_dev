@@ -1,0 +1,10 @@
+[08/07/2020 20:11:30] : <---------------------------------------------------->
+[08/07/2020 20:11:30] : [Inicio] -> 08/07/2020 20:11:30
+[08/07/2020 20:11:30] : [IniSystem]-> Licença Inválida para este computador
+[08/07/2020 20:11:31] : [VerificaConfiguracao] (IniSystem) Licença inválida. Solicite uma licença para este terminal.
+[08/07/2020 20:11:31] : erro na fc VerificaConfiguracao -> 05
+[08/07/2020 20:11:32] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[08/07/2020 20:11:33] : ServiceControl - Version  1.0.4.51.29032020
+[08/07/2020 20:11:37] : [frmConfig.IniForm] (exception) -> Valor não pode ser nulo.
+Nome do parâmetro: path
+[08/07/2020 20:11:37] : [frmConfig_Load] (Exception) -> A propriedade ConnectionString não foi inicializada.

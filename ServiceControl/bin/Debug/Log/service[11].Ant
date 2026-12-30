@@ -1,0 +1,39 @@
+[11/12/2018 23:17:14] : <---------------------------------------------------->
+[11/12/2018 23:17:14] : [Inicio] -> 11/12/2018 23:17:14
+[11/12/2018 23:17:14] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[11/12/2018 23:17:14] : [IniciarServico] -> Service status : Running
+[11/12/2018 23:17:30] : 1----------------------------------------------------------
+[11/12/2018 23:17:32] : [SelectUser] pUser->Admin
+[11/12/2018 23:17:32] : [SelectUser] pPwd ->Áäíéî
+[11/12/2018 23:17:32] : iRet - > Senha Correta
+[11/12/2018 23:17:32] : -----------------------------------------------------------
+[11/12/2018 23:17:32] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[11/12/2018 23:17:32] : ServiceControl - Version  1.0.4.3.210918
+[11/12/2018 23:17:32] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[11/12/2018 23:17:32] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[11/12/2018 23:21:32] : <---------------------------------------------------->
+[11/12/2018 23:21:32] : [Inicio] -> 11/12/2018 23:21:32
+[11/12/2018 23:21:33] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[11/12/2018 23:21:33] : [IniciarServico] -> Service status : Running
+[11/12/2018 23:21:38] : 1----------------------------------------------------------
+[11/12/2018 23:21:38] : [SelectUser] pUser->Admin
+[11/12/2018 23:21:38] : [SelectUser] pPwd ->Áäíéî
+[11/12/2018 23:21:38] : iRet - > Senha Correta
+[11/12/2018 23:21:38] : -----------------------------------------------------------
+[11/12/2018 23:21:38] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[11/12/2018 23:21:38] : ServiceControl - Version  1.0.4.3.210918
+[11/12/2018 23:21:38] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[11/12/2018 23:21:38] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[11/12/2018 23:23:25] : <---------------------------------------------------->
+[11/12/2018 23:23:25] : [Inicio] -> 11/12/2018 23:23:25
+[11/12/2018 23:23:25] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[11/12/2018 23:23:25] : [IniciarServico] -> Service status : Running
+[11/12/2018 23:23:30] : 1----------------------------------------------------------
+[11/12/2018 23:23:30] : [SelectUser] pUser->Admin
+[11/12/2018 23:23:30] : [SelectUser] pPwd ->Áäíéî
+[11/12/2018 23:23:30] : iRet - > Senha Correta
+[11/12/2018 23:23:30] : -----------------------------------------------------------
+[11/12/2018 23:23:31] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[11/12/2018 23:23:31] : ServiceControl - Version  1.0.4.3.210918
+[11/12/2018 23:23:31] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[11/12/2018 23:23:31] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]

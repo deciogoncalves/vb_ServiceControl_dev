@@ -1,0 +1,280 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ServiceControl
+</name>
+</assembly>
+<members>
+<member name="P:ServiceControl.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.about">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.add_data_base4">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.BarraSuperior">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.botao_001">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.ChatGPT_Image_30_de_jul__de_2026__15_04_50">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.default16">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_dervico_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_dervico_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_dervico_copy_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_dervico_copy_copy_copy_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_dervico_copy_trans">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.executa_ordem_de_servico_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.ferramentas_mini">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.fundo_login_1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.IMG_20170914_WA0004">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.img_add">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.img_add1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.imprimir_os_copy_002">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.imprimir_os_Transp">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.imprimir_os_Transp_Preview">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.imprimir_os2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.limpar">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.limpar1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.limpar2">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.limpeza">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.limpeza1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.login_003">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.login_0031">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.login_004">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.login_005">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.login_006">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy_copy_copy_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno_copy_copy_copy_copy_copy3">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_e_sic_pequeno1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_fechar_os">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_limpar_pesquisa">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_lupa">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_lupa1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.Logo_Marca">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.Logo_Modelo">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.Logo_Modelo_Nota">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_nova_os_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_Save">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_Save_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_User_add">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_User_add_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.logo_User_add_copy_2_copy_copy">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.lupa">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.pesquisa">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.pesquisa1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.ponto_de_interrogacao_318_52837">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.printer_os">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.printer_os1">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.Sharp_SG_220__3x1__004">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.tela_inicial_003">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.tela_inicial_008">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.UserWoman">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:ServiceControl.My.Resources.Resources.whatsapp02">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:ServiceControl.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+</members>
+</doc>

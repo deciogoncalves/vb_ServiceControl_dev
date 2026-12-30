@@ -1,0 +1,1943 @@
+[31/07/2026 10:22:14] : <---------------------------------------------------->
+[31/07/2026 10:22:14] : [Info] frmMain_Load()  -> 31/07/2026 10:22:14
+[31/07/2026 10:22:15] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 10:22:15] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 10:22:15] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 10:22:15] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 10:22:15] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 10:22:19] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 10:22:19] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 10:22:19] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 10:22:19] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 10:22:19] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 10:22:48] : <---------------------------------------------------->
+[31/07/2026 10:22:48] : [Info] frmMain_Load()  -> 31/07/2026 10:22:48
+[31/07/2026 10:22:48] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 10:22:48] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 10:22:48] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 10:22:48] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 10:22:48] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 10:22:53] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 10:22:53] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 10:22:53] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 10:22:53] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 10:22:53] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 10:24:00] : <---------------------------------------------------->
+[31/07/2026 10:24:00] : [Info] frmMain_Load()  -> 31/07/2026 10:24:00
+[31/07/2026 10:24:00] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 10:24:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 10:24:00] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 10:24:00] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 10:24:00] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 10:24:05] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 10:24:05] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 10:24:05] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 10:24:05] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 10:24:05] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 10:24:43] : <---------------------------------------------------->
+[31/07/2026 10:24:43] : [Info] frmMain_Load()  -> 31/07/2026 10:24:43
+[31/07/2026 10:24:43] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 10:24:43] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 10:24:43] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 10:24:43] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 10:24:43] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 10:24:49] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 10:24:49] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 10:24:49] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 10:24:49] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 10:24:49] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 11:45:54] : <---------------------------------------------------->
+[31/07/2026 11:45:54] : [Info] frmMain_Load()  -> 31/07/2026 11:45:54
+[31/07/2026 11:45:54] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 11:45:54] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 11:45:54] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 11:45:54] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 11:45:54] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 11:45:59] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 11:45:59] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 11:45:59] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 11:45:59] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 11:45:59] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:10:32] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:10:34] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1765 ms
+[31/07/2026 12:12:06] : <---------------------------------------------------->
+[31/07/2026 12:12:06] : [Info] frmMain_Load()  -> 31/07/2026 12:12:06
+[31/07/2026 12:12:07] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:12:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:12:07] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:12:07] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:12:07] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:12:10] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:12:10] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:12:10] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:12:10] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:12:10] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:12:12] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:12:14] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1823 ms
+[31/07/2026 12:19:07] : <---------------------------------------------------->
+[31/07/2026 12:19:07] : [Info] frmMain_Load()  -> 31/07/2026 12:19:07
+[31/07/2026 12:19:07] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:19:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:19:08] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:19:08] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:19:08] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:19:12] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:19:12] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:19:12] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:19:12] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:19:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:23:19] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:23:21] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1380 ms
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:22] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:23] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:24] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:25] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:26] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:43] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:44] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:45] : mouse move...
+[31/07/2026 12:23:56] : mouse move...
+[31/07/2026 12:23:56] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:23:57] : mouse move...
+[31/07/2026 12:33:15] : <---------------------------------------------------->
+[31/07/2026 12:33:15] : [Info] frmMain_Load()  -> 31/07/2026 12:33:15
+[31/07/2026 12:33:16] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:33:16] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:33:16] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:33:16] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:33:16] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:33:20] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:33:20] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:33:20] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:33:20] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:33:20] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:33:21] : frmMain_MouseMove
+[31/07/2026 12:33:22] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:33:23] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1719 ms
+[31/07/2026 12:33:23] : frmMain_MouseMove
+[31/07/2026 12:33:23] : frmMain_MouseMove
+[31/07/2026 12:33:57] : frmMain_MouseMove
+[31/07/2026 12:33:58] : frmMain_MouseMove
+[31/07/2026 12:33:58] : frmMain_MouseMove
+[31/07/2026 12:34:02] : frmMain_MouseMove
+[31/07/2026 12:34:06] : frmMain_MouseMove
+[31/07/2026 12:34:06] : frmMain_MouseMove
+[31/07/2026 12:34:27] : frmMain_MouseMove
+[31/07/2026 12:34:28] : frmMain_MouseMove
+[31/07/2026 12:34:33] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:34] : frmMain_MouseMove
+[31/07/2026 12:34:35] : frmMain_MouseMove
+[31/07/2026 12:34:35] : frmMain_MouseMove
+[31/07/2026 12:34:35] : frmMain_MouseMove
+[31/07/2026 12:34:35] : frmMain_MouseMove
+[31/07/2026 12:34:35] : frmMain_MouseMove
+[31/07/2026 12:36:05] : <---------------------------------------------------->
+[31/07/2026 12:36:05] : [Info] frmMain_Load()  -> 31/07/2026 12:36:05
+[31/07/2026 12:36:05] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:36:05] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:36:05] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:36:05] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:36:05] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:36:09] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:36:09] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:36:09] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:36:09] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:36:09] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:38:08] : <---------------------------------------------------->
+[31/07/2026 12:38:08] : [Info] frmMain_Load()  -> 31/07/2026 12:38:08
+[31/07/2026 12:38:09] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:38:09] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:38:09] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:38:09] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:38:09] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:38:13] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:38:13] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:38:13] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:38:13] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:38:13] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:38:51] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:38:55] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 3147 ms
+[31/07/2026 12:39:27] : <---------------------------------------------------->
+[31/07/2026 12:39:28] : [Info] frmMain_Load()  -> 31/07/2026 12:39:27
+[31/07/2026 12:39:28] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 12:39:28] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 12:39:28] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 12:39:28] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 12:39:28] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 12:39:35] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 12:39:35] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 12:39:35] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 12:39:35] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 12:39:35] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 12:39:39] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 12:39:40] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1455 ms
+[31/07/2026 12:42:23] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 14:49:25] : <---------------------------------------------------->
+[31/07/2026 14:49:25] : [Info] frmMain_Load()  -> 31/07/2026 14:49:25
+[31/07/2026 14:49:25] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 14:49:25] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 14:49:25] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 14:49:25] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 14:49:25] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 14:51:56] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 14:51:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 14:51:56] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 14:51:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 14:51:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 14:53:45] : <---------------------------------------------------->
+[31/07/2026 14:53:45] : [Info] frmMain_Load()  -> 31/07/2026 14:53:45
+[31/07/2026 14:53:45] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 14:53:45] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 14:53:45] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 14:53:45] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 14:53:45] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 14:53:52] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 14:53:52] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 14:53:52] : [Info] Login(pws) digitado -> 
+[31/07/2026 14:53:52] : [Info] Login() -> Senha incorreta ou usuário não encontrado.
+[31/07/2026 16:14:18] : <---------------------------------------------------->
+[31/07/2026 16:14:18] : [Info] frmMain_Load()  -> 31/07/2026 16:14:18
+[31/07/2026 16:14:18] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:14:18] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:14:18] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:14:18] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:14:18] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:14:22] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:14:22] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:14:22] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:14:22] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:14:22] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:14:24] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 16:14:25] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1417 ms
+[31/07/2026 16:14:40] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  AND ( ( EquipamentoOS LIKE '%yahoo%' OR EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR ClienteEmail LIKE '%yahoo%'  OR ClienteCelular LIKE '%yahoo%' OR ClienteNome LIKE '%yahoo%'  OR TipoEquipamento LIKE '%yahoo%'  OR ModeloEquipamento LIKE '%yahoo%'   OR MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:14:40] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'AND'.
+[31/07/2026 16:28:22] : <---------------------------------------------------->
+[31/07/2026 16:28:22] : [Info] frmMain_Load()  -> 31/07/2026 16:28:22
+[31/07/2026 16:28:22] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:28:22] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:28:22] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:28:22] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:28:22] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:28:26] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:28:26] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:28:26] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:28:26] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:28:26] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:28:35] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  AND (AND ( EquipamentoOS LIKE '%yahoo%' OR EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR ClienteEmail LIKE '%yahoo%'  OR ClienteCelular LIKE '%yahoo%' OR ClienteNome LIKE '%yahoo%'  OR TipoEquipamento LIKE '%yahoo%'  OR ModeloEquipamento LIKE '%yahoo%'   OR MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:28:35] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'AND'.
+[31/07/2026 16:39:13] : <---------------------------------------------------->
+[31/07/2026 16:39:13] : [Info] frmMain_Load()  -> 31/07/2026 16:39:13
+[31/07/2026 16:39:13] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:39:13] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:39:13] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:39:13] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:39:13] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:39:18] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:39:18] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:39:18] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:39:18] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:39:18] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:40:29] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  WHERE ( ( EquipamentoOS LIKE '%yahoo%' OR EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR ClienteEmail LIKE '%yahoo%'  OR ClienteCelular LIKE '%yahoo%' OR ClienteNome LIKE '%yahoo%'  OR TipoEquipamento LIKE '%yahoo%'  OR ModeloEquipamento LIKE '%yahoo%'   OR MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:40:29] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'WHERE'.
+[31/07/2026 16:40:45] : <---------------------------------------------------->
+[31/07/2026 16:40:45] : [Info] frmMain_Load()  -> 31/07/2026 16:40:45
+[31/07/2026 16:40:45] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:40:45] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:40:45] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:40:45] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:40:45] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:40:49] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:40:49] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:40:49] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:40:49] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:40:49] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:41:31] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  WHERE  ( EquipamentoOS LIKE '%yahoo%' OR EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR ClienteEmail LIKE '%yahoo%'  OR ClienteCelular LIKE '%yahoo%' OR ClienteNome LIKE '%yahoo%'  OR TipoEquipamento LIKE '%yahoo%'  OR ModeloEquipamento LIKE '%yahoo%'   OR MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:41:31] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'WHERE'.
+[31/07/2026 16:42:51] : <---------------------------------------------------->
+[31/07/2026 16:42:51] : [Info] frmMain_Load()  -> 31/07/2026 16:42:51
+[31/07/2026 16:42:51] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:42:51] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:42:51] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:42:51] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:42:51] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:42:56] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:42:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:42:56] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:42:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:42:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:43:21] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ( EquipamentoOS LIKE '%yahoo%' OR EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR ClienteEmail LIKE '%yahoo%'  OR ClienteCelular LIKE '%yahoo%' OR ClienteNome LIKE '%yahoo%'  OR TipoEquipamento LIKE '%yahoo%'  OR ModeloEquipamento LIKE '%yahoo%'   OR MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:43:23] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 57  -  Tempo de consulta 1660 ms
+[31/07/2026 16:47:56] : <---------------------------------------------------->
+[31/07/2026 16:47:56] : [Info] frmMain_Load()  -> 31/07/2026 16:47:56
+[31/07/2026 16:47:56] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:47:56] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:47:56] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:47:56] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:47:56] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:47:59] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:47:59] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:47:59] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:47:59] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:47:59] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:48:10] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ( EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 16:48:12] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 57  -  Tempo de consulta 1629 ms
+[31/07/2026 16:50:55] : <---------------------------------------------------->
+[31/07/2026 16:50:55] : [Info] frmMain_Load()  -> 31/07/2026 16:50:55
+[31/07/2026 16:50:55] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:50:55] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:50:56] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:50:56] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:50:56] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:50:59] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:50:59] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:50:59] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:50:59] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:50:59] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:51:32] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver'
+ (EquipamentoOS LIKE '%decio%' OR 
+EquipamentoDefeitoReclamado LIKE '%decio%' OR Descricao LIKE '%decio%' OR 
+ClienteEmail LIKE '%decio%' OR 
+ClienteCelular LIKE '%decio%' OR 
+ClienteNome LIKE '%decio%'  OR 
+TipoEquipamento LIKE '%decio%' OR 
+ModeloEquipamento LIKE '%decio%' OR 
+MarcaEquipamento LIKE '%decio%') Order By EquipamentoOS DESC;
+[31/07/2026 16:51:32] : [PreencheListView] (Exception) -> Incorrect syntax near 'EquipamentoOS'.
+[31/07/2026 16:58:06] : <---------------------------------------------------->
+[31/07/2026 16:58:06] : [Info] frmMain_Load()  -> 31/07/2026 16:58:06
+[31/07/2026 16:58:06] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:58:06] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:58:06] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:58:06] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:58:06] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:58:12] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:58:12] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:58:12] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:58:12] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:58:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 16:59:51] : <---------------------------------------------------->
+[31/07/2026 16:59:52] : [Info] frmMain_Load()  -> 31/07/2026 16:59:51
+[31/07/2026 16:59:52] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 16:59:52] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 16:59:52] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 16:59:52] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 16:59:52] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 16:59:56] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 16:59:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 16:59:56] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 16:59:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 16:59:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:01:15] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 17:01:17] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1349 ms
+[31/07/2026 17:01:48] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  AND (
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:01:48] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'AND'.
+[31/07/2026 17:07:59] : <---------------------------------------------------->
+[31/07/2026 17:07:59] : [Info] frmMain_Load()  -> 31/07/2026 17:07:59
+[31/07/2026 17:08:00] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:08:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:08:00] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:08:00] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:08:00] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:08:03] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:08:03] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:08:03] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:08:03] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:08:03] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:08:15] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  WHERE 
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:08:15] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'WHERE'.
+[31/07/2026 17:10:02] : <---------------------------------------------------->
+[31/07/2026 17:10:02] : [Info] frmMain_Load()  -> 31/07/2026 17:10:02
+[31/07/2026 17:10:02] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:10:02] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:10:02] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:10:02] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:10:02] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:10:05] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:10:05] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:10:05] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:10:05] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:10:05] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:10:13] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where 
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:10:14] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 57  -  Tempo de consulta 1256 ms
+[31/07/2026 17:10:29] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver' AND (
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:10:29] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'Order'.
+[31/07/2026 17:10:31] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver' AND (
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:10:31] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'Order'.
+[31/07/2026 17:11:59] : <---------------------------------------------------->
+[31/07/2026 17:11:59] : [Info] frmMain_Load()  -> 31/07/2026 17:11:59
+[31/07/2026 17:11:59] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:11:59] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:11:59] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:11:59] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:11:59] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:12:02] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:12:02] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:12:02] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:12:02] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:12:02] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:12:11] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where 
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:12:13] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 57  -  Tempo de consulta 1685 ms
+[31/07/2026 17:12:25] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver'
+ AND 
+
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:12:26] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 23  -  Tempo de consulta 725 ms
+[31/07/2026 17:12:48] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver' and MarcaEquipamento = 'Gradiente'
+ AND 
+
+ (EquipamentoOS LIKE '%yahoo%' OR 
+EquipamentoDefeitoReclamado LIKE '%yahoo%' OR Descricao LIKE '%yahoo%' OR 
+ClienteEmail LIKE '%yahoo%' OR 
+ClienteCelular LIKE '%yahoo%' OR 
+ClienteNome LIKE '%yahoo%'  OR 
+TipoEquipamento LIKE '%yahoo%' OR 
+ModeloEquipamento LIKE '%yahoo%' OR 
+MarcaEquipamento LIKE '%yahoo%') Order By EquipamentoOS DESC;
+[31/07/2026 17:12:49] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 7  -  Tempo de consulta 288 ms
+[31/07/2026 17:13:12] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver' and MarcaEquipamento = 'Gradiente'
+ AND 
+
+ (EquipamentoOS LIKE '%1300%' OR 
+EquipamentoDefeitoReclamado LIKE '%1300%' OR Descricao LIKE '%1300%' OR 
+ClienteEmail LIKE '%1300%' OR 
+ClienteCelular LIKE '%1300%' OR 
+ClienteNome LIKE '%1300%'  OR 
+TipoEquipamento LIKE '%1300%' OR 
+ModeloEquipamento LIKE '%1300%' OR 
+MarcaEquipamento LIKE '%1300%') Order By EquipamentoOS DESC;
+[31/07/2026 17:13:12] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 7  -  Tempo de consulta 271 ms
+[31/07/2026 17:13:24] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Receiver' and MarcaEquipamento = 'Gradiente'
+ AND 
+
+ (EquipamentoOS LIKE '%M-1300%' OR 
+EquipamentoDefeitoReclamado LIKE '%M-1300%' OR Descricao LIKE '%M-1300%' OR 
+ClienteEmail LIKE '%M-1300%' OR 
+ClienteCelular LIKE '%M-1300%' OR 
+ClienteNome LIKE '%M-1300%'  OR 
+TipoEquipamento LIKE '%M-1300%' OR 
+ModeloEquipamento LIKE '%M-1300%' OR 
+MarcaEquipamento LIKE '%M-1300%') Order By EquipamentoOS DESC;
+[31/07/2026 17:13:24] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 2  -  Tempo de consulta 100 ms
+[31/07/2026 17:34:05] : <---------------------------------------------------->
+[31/07/2026 17:34:05] : [Info] frmMain_Load()  -> 31/07/2026 17:34:05
+[31/07/2026 17:34:05] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:34:05] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:34:05] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:34:05] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:34:05] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:34:08] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:34:08] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:34:08] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:34:08] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:34:09] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:36:41] : <---------------------------------------------------->
+[31/07/2026 17:36:41] : [Info] frmMain_Load()  -> 31/07/2026 17:36:41
+[31/07/2026 17:36:41] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:36:41] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:36:41] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:36:41] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:36:41] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:36:46] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:36:46] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:36:46] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:36:46] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:36:46] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:37:01] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'toca disco USB' ORDER BY EquipamentoOS DESC;
+[31/07/2026 17:37:01] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 1  -  Tempo de consulta 13 ms
+[31/07/2026 17:47:34] : <---------------------------------------------------->
+[31/07/2026 17:47:34] : [Info] frmMain_Load()  -> 31/07/2026 17:47:34
+[31/07/2026 17:47:34] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:47:34] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:47:34] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:47:34] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:47:34] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:47:38] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:47:38] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:47:38] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:47:38] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:47:38] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:47:40] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 17:47:42] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 590  -  Tempo de consulta 1386 ms
+[31/07/2026 17:47:50] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 17:49:45] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 17:57:08] : <---------------------------------------------------->
+[31/07/2026 17:57:08] : [Info] frmMain_Load()  -> 31/07/2026 17:57:08
+[31/07/2026 17:57:08] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 17:57:08] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 17:57:08] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 17:57:08] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 17:57:08] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 17:57:16] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 17:57:16] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 17:57:16] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 17:57:16] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 17:57:16] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 17:57:38] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ORDER BY EquipamentoOS DESC;
+[31/07/2026 17:57:38] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'ORDER'.
+[31/07/2026 17:57:40] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ORDER BY EquipamentoOS DESC;
+[31/07/2026 17:57:40] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'ORDER'.
+[31/07/2026 17:57:42] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ORDER BY EquipamentoOS DESC;
+[31/07/2026 17:57:42] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'ORDER'.
+[31/07/2026 17:57:54] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where  ORDER BY EquipamentoOS DESC;
+[31/07/2026 17:57:54] : [PreencheListView] (Exception) -> Incorrect syntax near the keyword 'ORDER'.
+[31/07/2026 17:58:02] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 17:58:04] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1664 ms
+[31/07/2026 17:58:06] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:07:53] : <---------------------------------------------------->
+[31/07/2026 18:07:53] : [Info] frmMain_Load()  -> 31/07/2026 18:07:53
+[31/07/2026 18:07:53] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:07:53] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:07:53] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:07:53] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:07:53] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:07:57] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:07:57] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:07:57] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:07:57] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:07:57] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:08:05] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:08:07] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1736 ms
+[31/07/2026 18:08:09] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:08:09] : [PreencheListView] (Exception) -> EqipamentoStatusDescricao
+[31/07/2026 18:09:42] : <---------------------------------------------------->
+[31/07/2026 18:09:42] : [Info] frmMain_Load()  -> 31/07/2026 18:09:42
+[31/07/2026 18:09:42] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:09:42] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:09:42] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:09:42] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:09:42] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:09:45] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:09:45] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:09:45] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:09:45] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:09:45] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:09:47] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:09:49] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1738 ms
+[31/07/2026 18:09:55] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:14:41] : <---------------------------------------------------->
+[31/07/2026 18:14:41] : [Info] frmMain_Load()  -> 31/07/2026 18:14:41
+[31/07/2026 18:14:41] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:14:41] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:14:41] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:14:41] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:14:41] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:14:44] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:14:45] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:14:45] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:14:45] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:14:45] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:14:49] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:14:51] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1817 ms
+[31/07/2026 18:14:53] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:19:49] : <---------------------------------------------------->
+[31/07/2026 18:19:49] : [Info] frmMain_Load()  -> 31/07/2026 18:19:49
+[31/07/2026 18:19:49] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:19:49] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:19:49] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:19:49] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:19:49] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:19:52] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:19:52] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:19:52] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:19:52] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:19:52] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:19:55] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:19:56] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1428 ms
+[31/07/2026 18:19:58] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:21:56] : <---------------------------------------------------->
+[31/07/2026 18:21:56] : [Info] frmMain_Load()  -> 31/07/2026 18:21:56
+[31/07/2026 18:21:56] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:21:56] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:21:56] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:21:56] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:21:56] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:22:01] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:22:01] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:22:01] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:22:01] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:22:01] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:22:06] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:22:07] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 589  -  Tempo de consulta 1675 ms
+[31/07/2026 18:22:08] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:24:16] : <---------------------------------------------------->
+[31/07/2026 18:24:16] : [Info] frmMain_Load()  -> 31/07/2026 18:24:16
+[31/07/2026 18:24:16] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:24:16] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:24:16] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:24:16] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:24:16] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:24:19] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:24:19] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:24:19] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:24:19] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:24:19] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:24:21] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:24:23] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 588  -  Tempo de consulta 1359 ms
+[31/07/2026 18:24:24] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:28:28] : <---------------------------------------------------->
+[31/07/2026 18:28:28] : [Info] frmMain_Load()  -> 31/07/2026 18:28:28
+[31/07/2026 18:28:28] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:28:28] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:28:28] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:28:28] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:28:28] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:28:33] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:28:33] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:28:33] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:28:33] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:28:33] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:28:37] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 18:28:39] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 587  -  Tempo de consulta 1782 ms
+[31/07/2026 18:28:42] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[31/07/2026 18:28:54] : [Info] linkAtualizaStatus() => Status atual alterado para: Em manutenção
+[31/07/2026 18:37:10] : <---------------------------------------------------->
+[31/07/2026 18:37:10] : [Info] frmMain_Load()  -> 31/07/2026 18:37:10
+[31/07/2026 18:37:10] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:37:10] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:37:10] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:37:10] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:37:10] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:37:20] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:37:20] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:37:20] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:37:20] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:37:20] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:37:25] : tProtTela_Tick(0,00285)
+[31/07/2026 18:37:30] : tProtTela_Tick(0,00493333333333333)
+[31/07/2026 18:37:35] : tProtTela_Tick(0,0807166666666667)
+[31/07/2026 18:37:40] : tProtTela_Tick(0,16405)
+[31/07/2026 18:37:45] : tProtTela_Tick(0,247383333333333)
+[31/07/2026 18:37:50] : tProtTela_Tick(0,330716666666667)
+[31/07/2026 18:37:55] : tProtTela_Tick(0,00285)
+[31/07/2026 18:38:00] : tProtTela_Tick(0,00546666666666667)
+[31/07/2026 18:38:05] : tProtTela_Tick(0,00156666666666667)
+[31/07/2026 18:38:10] : tProtTela_Tick(0,00103333333333333)
+[31/07/2026 18:38:15] : tProtTela_Tick(0,0836)
+[31/07/2026 18:38:20] : tProtTela_Tick(0,167183333333333)
+[31/07/2026 18:38:25] : tProtTela_Tick(0,00025)
+[31/07/2026 18:38:30] : tProtTela_Tick(0,0013)
+[31/07/2026 18:39:17] : <---------------------------------------------------->
+[31/07/2026 18:39:17] : [Info] frmMain_Load()  -> 31/07/2026 18:39:17
+[31/07/2026 18:39:17] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 18:39:17] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 18:39:17] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 18:39:17] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 18:39:17] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 18:39:21] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 18:39:21] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 18:39:21] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 18:39:21] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 18:39:21] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 18:39:26] : tProtTela_Tick(0)
+[31/07/2026 18:39:31] : tProtTela_Tick(0,0213666666666667)
+[31/07/2026 18:39:36] : tProtTela_Tick(0,10495)
+[31/07/2026 18:39:41] : tProtTela_Tick(0,188283333333333)
+[31/07/2026 18:39:46] : tProtTela_Tick(0,271616666666667)
+[31/07/2026 18:39:51] : tProtTela_Tick(0,35495)
+[31/07/2026 18:39:56] : tProtTela_Tick(0,01275)
+[31/07/2026 18:40:01] : tProtTela_Tick(0,0960833333333333)
+[31/07/2026 18:40:06] : tProtTela_Tick(0,179416666666667)
+[31/07/2026 18:40:11] : tProtTela_Tick(0,26275)
+[31/07/2026 18:40:16] : tProtTela_Tick(0,346083333333333)
+[31/07/2026 18:40:21] : tProtTela_Tick(0,429416666666667)
+[31/07/2026 18:40:26] : tProtTela_Tick(0,01275)
+[31/07/2026 18:40:31] : tProtTela_Tick(0,0960833333333333)
+[31/07/2026 18:40:36] : tProtTela_Tick(0,179416666666667)
+[31/07/2026 18:40:41] : tProtTela_Tick(0,26275)
+[31/07/2026 18:40:46] : tProtTela_Tick(0,346083333333333)
+[31/07/2026 18:40:51] : tProtTela_Tick(0,429416666666667)
+[31/07/2026 18:40:56] : tProtTela_Tick(0,0026)
+[31/07/2026 18:41:01] : tProtTela_Tick(0,0447833333333333)
+[31/07/2026 18:41:06] : tProtTela_Tick(0,128116666666667)
+[31/07/2026 18:41:11] : tProtTela_Tick(0,21145)
+[31/07/2026 18:41:16] : tProtTela_Tick(0,294783333333333)
+[31/07/2026 18:41:21] : tProtTela_Tick(0,378116666666667)
+[31/07/2026 18:41:26] : tProtTela_Tick(0,01275)
+[31/07/2026 18:41:31] : tProtTela_Tick(0,05625)
+[31/07/2026 18:41:36] : tProtTela_Tick(0,000783333333333333)
+[31/07/2026 18:41:41] : tProtTela_Tick(0,00156666666666667)
+[31/07/2026 18:41:46] : tProtTela_Tick(0,01015)
+[31/07/2026 18:41:51] : tProtTela_Tick(0,0708333333333333)
+[31/07/2026 18:41:56] : tProtTela_Tick(0,01275)
+[31/07/2026 18:42:01] : tProtTela_Tick(0,0960833333333333)
+[31/07/2026 18:42:06] : tProtTela_Tick(0,179416666666667)
+[31/07/2026 18:42:11] : tProtTela_Tick(0,26275)
+[31/07/2026 18:42:16] : tProtTela_Tick(0,346083333333333)
+[31/07/2026 18:42:21] : tProtTela_Tick(0,429416666666667)
+[31/07/2026 18:42:26] : tProtTela_Tick(0,01275)
+[31/07/2026 18:42:31] : tProtTela_Tick(0,0960833333333333)
+[31/07/2026 18:42:36] : tProtTela_Tick(0,179416666666667)
+[31/07/2026 18:42:41] : tProtTela_Tick(0,26275)
+[31/07/2026 18:42:46] : tProtTela_Tick(0,346083333333333)
+[31/07/2026 18:42:51] : tProtTela_Tick(0,429416666666667)
+[31/07/2026 18:42:56] : tProtTela_Tick(0,01275)
+[31/07/2026 18:43:01] : tProtTela_Tick(0,0960833333333333)
+[31/07/2026 18:43:06] : tProtTela_Tick(0,179416666666667)
+[31/07/2026 18:43:11] : tProtTela_Tick(0,26275)
+[31/07/2026 18:43:16] : tProtTela_Tick(0,346083333333333)
+[31/07/2026 18:43:21] : tProtTela_Tick(0,429416666666667)
+[31/07/2026 18:43:26] : tProtTela_Tick(0,01275)
+[31/07/2026 18:43:31] : tProtTela_Tick(0,09635)
+[31/07/2026 18:43:36] : tProtTela_Tick(0,179683333333333)
+[31/07/2026 18:43:41] : tProtTela_Tick(0,263016666666667)
+[31/07/2026 18:43:46] : tProtTela_Tick(0,34635)
+[31/07/2026 18:43:51] : tProtTela_Tick(0,429683333333333)
+[31/07/2026 18:43:56] : tProtTela_Tick(0,0130166666666667)
+[31/07/2026 18:44:01] : tProtTela_Tick(0,0966)
+[31/07/2026 18:44:06] : tProtTela_Tick(0,179933333333333)
+[31/07/2026 18:44:11] : tProtTela_Tick(0,263266666666667)
+[31/07/2026 18:44:16] : tProtTela_Tick(0,3466)
+[31/07/2026 18:44:21] : tProtTela_Tick(0,429933333333333)
+[31/07/2026 18:44:26] : tProtTela_Tick(0,0132666666666667)
+[31/07/2026 18:44:31] : tProtTela_Tick(0,0966)
+[31/07/2026 18:44:36] : tProtTela_Tick(0,179933333333333)
+[31/07/2026 18:44:41] : tProtTela_Tick(0,263266666666667)
+[31/07/2026 18:44:46] : tProtTela_Tick(0,3466)
+[31/07/2026 18:44:51] : tProtTela_Tick(0,429933333333333)
+[31/07/2026 18:44:56] : tProtTela_Tick(0,0132666666666667)
+[31/07/2026 18:45:01] : tProtTela_Tick(0,0966)
+[31/07/2026 18:45:06] : tProtTela_Tick(0,179933333333333)
+[31/07/2026 18:45:11] : tProtTela_Tick(0,263266666666667)
+[31/07/2026 18:45:16] : tProtTela_Tick(0,3466)
+[31/07/2026 18:45:21] : tProtTela_Tick(0,429933333333333)
+[31/07/2026 18:45:26] : tProtTela_Tick(0,0132666666666667)
+[31/07/2026 18:45:31] : tProtTela_Tick(0,0966)
+[31/07/2026 18:45:36] : tProtTela_Tick(0,179933333333333)
+[31/07/2026 18:45:41] : tProtTela_Tick(0,263266666666667)
+[31/07/2026 18:45:46] : tProtTela_Tick(0,3466)
+[31/07/2026 18:45:51] : tProtTela_Tick(0,4302)
+[31/07/2026 18:45:56] : tProtTela_Tick(0,0138)
+[31/07/2026 18:46:01] : tProtTela_Tick(0,0971333333333333)
+[31/07/2026 18:46:06] : tProtTela_Tick(0,180716666666667)
+[31/07/2026 18:46:11] : tProtTela_Tick(0,26405)
+[31/07/2026 18:46:16] : tProtTela_Tick(0,347383333333333)
+[31/07/2026 18:46:21] : tProtTela_Tick(0,430716666666667)
+[31/07/2026 18:46:26] : tProtTela_Tick(0,0143166666666667)
+[31/07/2026 18:46:31] : tProtTela_Tick(0,09765)
+[31/07/2026 18:46:36] : tProtTela_Tick(0,180983333333333)
+[31/07/2026 18:46:41] : tProtTela_Tick(0,264583333333333)
+[31/07/2026 18:46:46] : tProtTela_Tick(0,347916666666667)
+[31/07/2026 18:46:51] : tProtTela_Tick(0,43125)
+[31/07/2026 18:46:56] : tProtTela_Tick(0,51485)
+[31/07/2026 18:47:01] : tProtTela_Tick(0,598433333333333)
+[31/07/2026 18:47:06] : tProtTela_Tick(0,681766666666667)
+[31/07/2026 18:47:11] : tProtTela_Tick(0,765366666666667)
+[31/07/2026 18:47:16] : tProtTela_Tick(0,84895)
+[31/07/2026 18:47:21] : tProtTela_Tick(0,932283333333333)
+[31/07/2026 18:47:26] : tProtTela_Tick(0,0156166666666667)
+[31/07/2026 18:47:31] : tProtTela_Tick(0,09895)
+[31/07/2026 18:47:36] : tProtTela_Tick(0,18255)
+[31/07/2026 18:47:41] : tProtTela_Tick(0,265883333333333)
+[31/07/2026 18:47:46] : tProtTela_Tick(0,349483333333333)
+[31/07/2026 18:47:51] : tProtTela_Tick(0,433066666666667)
+[31/07/2026 18:47:56] : tProtTela_Tick(0,0164)
+[31/07/2026 18:48:01] : tProtTela_Tick(0,0997333333333333)
+[31/07/2026 18:48:06] : tProtTela_Tick(0,183066666666667)
+[31/07/2026 18:48:11] : tProtTela_Tick(0,2664)
+[31/07/2026 18:48:16] : tProtTela_Tick(0,349733333333333)
+[31/07/2026 18:48:21] : tProtTela_Tick(0,433066666666667)
+[31/07/2026 18:48:26] : tProtTela_Tick(0,0161333333333333)
+[31/07/2026 18:48:31] : tProtTela_Tick(0,0994666666666667)
+[31/07/2026 18:48:36] : tProtTela_Tick(0,1828)
+[31/07/2026 18:48:41] : tProtTela_Tick(0,266133333333333)
+[31/07/2026 18:48:46] : tProtTela_Tick(0,349466666666667)
+[31/07/2026 18:48:51] : tProtTela_Tick(0,4328)
+[31/07/2026 18:48:56] : tProtTela_Tick(0,0164)
+[31/07/2026 18:49:01] : tProtTela_Tick(0,1)
+[31/07/2026 18:49:06] : tProtTela_Tick(0,183333333333333)
+[31/07/2026 18:49:11] : tProtTela_Tick(0,266666666666667)
+[31/07/2026 18:49:16] : tProtTela_Tick(0,35)
+[31/07/2026 18:49:21] : tProtTela_Tick(0,433333333333333)
+[31/07/2026 18:49:26] : tProtTela_Tick(0,0166666666666667)
+[31/07/2026 18:49:31] : tProtTela_Tick(0,1)
+[31/07/2026 18:49:36] : tProtTela_Tick(0,1836)
+[31/07/2026 18:49:41] : tProtTela_Tick(0,266933333333333)
+[31/07/2026 18:49:46] : tProtTela_Tick(0,350266666666667)
+[31/07/2026 18:49:51] : tProtTela_Tick(0,43385)
+[31/07/2026 18:49:56] : tProtTela_Tick(0,0169166666666667)
+[31/07/2026 18:50:01] : tProtTela_Tick(0,100516666666667)
+[31/07/2026 18:50:06] : tProtTela_Tick(0,18385)
+[31/07/2026 18:50:11] : tProtTela_Tick(0,267433333333333)
+[31/07/2026 18:50:16] : tProtTela_Tick(0,350766666666667)
+[31/07/2026 18:50:21] : tProtTela_Tick(0,4341)
+[31/07/2026 18:50:26] : tProtTela_Tick(0,0177)
+[31/07/2026 18:50:31] : tProtTela_Tick(0,101033333333333)
+[31/07/2026 18:50:36] : tProtTela_Tick(0,184366666666667)
+[31/07/2026 18:50:41] : tProtTela_Tick(0,267966666666667)
+[31/07/2026 18:50:46] : tProtTela_Tick(0,3513)
+[31/07/2026 18:50:51] : tProtTela_Tick(0,434633333333333)
+[31/07/2026 18:50:56] : tProtTela_Tick(0,0179666666666667)
+[31/07/2026 18:51:01] : tProtTela_Tick(0,000783333333333333)
+[31/07/2026 18:51:06] : tProtTela_Tick(0,0841166666666667)
+[31/07/2026 18:51:11] : tProtTela_Tick(0,16745)
+[31/07/2026 18:51:16] : tProtTela_Tick(0,251033333333333)
+[31/07/2026 18:51:21] : tProtTela_Tick(0,334366666666667)
+[31/07/2026 18:51:26] : tProtTela_Tick(0,4177)
+[31/07/2026 18:51:31] : tProtTela_Tick(0,501033333333333)
+[31/07/2026 18:51:36] : tProtTela_Tick(0,584366666666667)
+[31/07/2026 18:51:41] : tProtTela_Tick(0,667966666666667)
+[31/07/2026 18:51:46] : tProtTela_Tick(0,7513)
+[31/07/2026 18:51:51] : tProtTela_Tick(0,834633333333333)
+[31/07/2026 18:51:56] : tProtTela_Tick(0,918233333333333)
+[31/07/2026 18:52:01] : tProtTela_Tick(1,00156666666667)
+[31/07/2026 18:52:01] : tProtTela_Tick(1,00156666666667) -> Entrou na protecao de tela
+[31/07/2026 18:52:06] : tProtTela_Tick(1,0849)
+[31/07/2026 18:52:06] : tProtTela_Tick(1,08515) -> Entrou na protecao de tela
+[31/07/2026 18:52:11] : tProtTela_Tick(1,16848333333333)
+[31/07/2026 18:52:11] : tProtTela_Tick(1,16875) -> Entrou na protecao de tela
+[31/07/2026 18:52:16] : tProtTela_Tick(1,25181666666667)
+[31/07/2026 18:52:16] : tProtTela_Tick(1,25208333333333) -> Entrou na protecao de tela
+[31/07/2026 18:52:21] : tProtTela_Tick(1,33515)
+[31/07/2026 18:52:21] : tProtTela_Tick(1,33541666666667) -> Entrou na protecao de tela
+[31/07/2026 18:52:26] : tProtTela_Tick(1,41848333333333)
+[31/07/2026 18:52:26] : tProtTela_Tick(1,419) -> Entrou na protecao de tela
+[31/07/2026 18:52:31] : tProtTela_Tick(1,50181666666667)
+[31/07/2026 18:52:31] : tProtTela_Tick(1,50233333333333) -> Entrou na protecao de tela
+[31/07/2026 18:52:36] : tProtTela_Tick(1,58515)
+[31/07/2026 18:52:36] : tProtTela_Tick(1,58593333333333) -> Entrou na protecao de tela
+[31/07/2026 18:52:41] : tProtTela_Tick(1,66848333333333)
+[31/07/2026 18:52:41] : tProtTela_Tick(1,669) -> Entrou na protecao de tela
+[31/07/2026 18:52:46] : tProtTela_Tick(1,75208333333333)
+[31/07/2026 18:52:46] : tProtTela_Tick(1,7526) -> Entrou na protecao de tela
+[31/07/2026 18:52:51] : tProtTela_Tick(1,83541666666667)
+[31/07/2026 18:52:51] : tProtTela_Tick(1,83593333333333) -> Entrou na protecao de tela
+[31/07/2026 18:52:56] : tProtTela_Tick(1,91875)
+[31/07/2026 18:52:56] : tProtTela_Tick(1,91926666666667) -> Entrou na protecao de tela
+[31/07/2026 18:53:01] : tProtTela_Tick(2,00208333333333)
+[31/07/2026 18:53:01] : tProtTela_Tick(2,00286666666667) -> Entrou na protecao de tela
+[31/07/2026 18:53:06] : tProtTela_Tick(2,08541666666667)
+[31/07/2026 18:53:06] : tProtTela_Tick(2,0862) -> Entrou na protecao de tela
+[31/07/2026 18:53:11] : tProtTela_Tick(2,16875)
+[31/07/2026 18:53:11] : tProtTela_Tick(2,16978333333333) -> Entrou na protecao de tela
+[31/07/2026 18:53:16] : tProtTela_Tick(2,25208333333333)
+[31/07/2026 18:53:16] : tProtTela_Tick(2,25311666666667) -> Entrou na protecao de tela
+[31/07/2026 18:53:21] : tProtTela_Tick(2,33541666666667)
+[31/07/2026 18:53:21] : tProtTela_Tick(2,33645) -> Entrou na protecao de tela
+[31/07/2026 18:53:26] : tProtTela_Tick(2,41875)
+[31/07/2026 18:53:26] : tProtTela_Tick(2,42005) -> Entrou na protecao de tela
+[31/07/2026 18:53:31] : tProtTela_Tick(2,50233333333333)
+[31/07/2026 18:53:31] : tProtTela_Tick(2,50338333333333) -> Entrou na protecao de tela
+[31/07/2026 18:53:36] : tProtTela_Tick(2,58566666666667)
+[31/07/2026 18:53:36] : tProtTela_Tick(2,58671666666667) -> Entrou na protecao de tela
+[31/07/2026 18:53:41] : tProtTela_Tick(2,669)
+[31/07/2026 18:53:41] : tProtTela_Tick(2,67005) -> Entrou na protecao de tela
+[31/07/2026 18:53:46] : tProtTela_Tick(2,7526)
+[31/07/2026 18:53:46] : tProtTela_Tick(2,7539) -> Entrou na protecao de tela
+[31/07/2026 18:53:51] : tProtTela_Tick(2,83593333333333)
+[31/07/2026 18:53:51] : tProtTela_Tick(2,83723333333333) -> Entrou na protecao de tela
+[31/07/2026 18:53:56] : tProtTela_Tick(2,91953333333333)
+[31/07/2026 18:53:56] : tProtTela_Tick(2,92083333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:01] : tProtTela_Tick(3,00286666666667)
+[31/07/2026 18:54:01] : tProtTela_Tick(3,00416666666667) -> Entrou na protecao de tela
+[31/07/2026 18:54:06] : tProtTela_Tick(3,0862)
+[31/07/2026 18:54:06] : tProtTela_Tick(3,0875) -> Entrou na protecao de tela
+[31/07/2026 18:54:11] : tProtTela_Tick(3,16953333333333)
+[31/07/2026 18:54:11] : tProtTela_Tick(3,17083333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:16] : tProtTela_Tick(3,25286666666667)
+[31/07/2026 18:54:16] : tProtTela_Tick(3,25468333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:21] : tProtTela_Tick(3,3362)
+[31/07/2026 18:54:21] : tProtTela_Tick(3,33775) -> Entrou na protecao de tela
+[31/07/2026 18:54:26] : tProtTela_Tick(3,41953333333333)
+[31/07/2026 18:54:26] : tProtTela_Tick(3,42108333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:31] : tProtTela_Tick(3,50286666666667)
+[31/07/2026 18:54:31] : tProtTela_Tick(3,50468333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:36] : tProtTela_Tick(3,5862)
+[31/07/2026 18:54:36] : tProtTela_Tick(3,58801666666667) -> Entrou na protecao de tela
+[31/07/2026 18:54:41] : tProtTela_Tick(3,66953333333333)
+[31/07/2026 18:54:41] : tProtTela_Tick(3,67135) -> Entrou na protecao de tela
+[31/07/2026 18:54:46] : tProtTela_Tick(3,75311666666667)
+[31/07/2026 18:54:46] : tProtTela_Tick(3,75495) -> Entrou na protecao de tela
+[31/07/2026 18:54:51] : tProtTela_Tick(3,83645)
+[31/07/2026 18:54:52] : tProtTela_Tick(3,83828333333333) -> Entrou na protecao de tela
+[31/07/2026 18:54:56] : tProtTela_Tick(3,91978333333333)
+[31/07/2026 18:54:57] : tProtTela_Tick(3,92186666666667) -> Entrou na protecao de tela
+[31/07/2026 18:55:01] : tProtTela_Tick(4,00338333333333)
+[31/07/2026 18:55:02] : tProtTela_Tick(4,00546666666667) -> Entrou na protecao de tela
+[31/07/2026 18:55:06] : tProtTela_Tick(4,08671666666667)
+[31/07/2026 18:55:07] : tProtTela_Tick(4,0888) -> Entrou na protecao de tela
+[31/07/2026 18:55:11] : tProtTela_Tick(4,17031666666667)
+[31/07/2026 18:55:12] : tProtTela_Tick(4,17265) -> Entrou na protecao de tela
+[31/07/2026 18:55:16] : tProtTela_Tick(4,2539)
+[31/07/2026 18:55:17] : tProtTela_Tick(4,25625) -> Entrou na protecao de tela
+[31/07/2026 18:55:21] : tProtTela_Tick(4,33723333333333)
+[31/07/2026 18:55:22] : tProtTela_Tick(4,33983333333333) -> Entrou na protecao de tela
+[31/07/2026 18:55:26] : tProtTela_Tick(4,42056666666667)
+[31/07/2026 18:55:27] : tProtTela_Tick(4,42291666666667) -> Entrou na protecao de tela
+[31/07/2026 18:55:31] : tProtTela_Tick(4,5039)
+[31/07/2026 18:55:32] : tProtTela_Tick(4,50625) -> Entrou na protecao de tela
+[31/07/2026 18:55:36] : tProtTela_Tick(4,58723333333333)
+[31/07/2026 18:55:37] : tProtTela_Tick(4,58958333333333) -> Entrou na protecao de tela
+[31/07/2026 18:55:41] : tProtTela_Tick(4,67056666666667)
+[31/07/2026 18:55:42] : tProtTela_Tick(4,67291666666667) -> Entrou na protecao de tela
+[31/07/2026 18:55:46] : tProtTela_Tick(4,7539)
+[31/07/2026 18:55:47] : tProtTela_Tick(4,7565) -> Entrou na protecao de tela
+[31/07/2026 18:55:51] : tProtTela_Tick(4,83723333333333)
+[31/07/2026 18:55:52] : tProtTela_Tick(4,83983333333333) -> Entrou na protecao de tela
+[31/07/2026 18:55:56] : tProtTela_Tick(4,92056666666667)
+[31/07/2026 18:55:57] : tProtTela_Tick(4,92316666666667) -> Entrou na protecao de tela
+[31/07/2026 18:56:02] : tProtTela_Tick(5,0039)
+[31/07/2026 18:56:02] : tProtTela_Tick(5,00703333333333) -> Entrou na protecao de tela
+[31/07/2026 18:56:06] : tProtTela_Tick(5,08723333333333)
+[31/07/2026 18:56:07] : tProtTela_Tick(5,0901) -> Entrou na protecao de tela
+[31/07/2026 18:56:12] : tProtTela_Tick(5,17056666666667)
+[31/07/2026 18:56:12] : tProtTela_Tick(5,17343333333333) -> Entrou na protecao de tela
+[31/07/2026 18:56:17] : tProtTela_Tick(5,2539)
+[31/07/2026 18:56:17] : tProtTela_Tick(5,25703333333333) -> Entrou na protecao de tela
+[31/07/2026 18:56:22] : tProtTela_Tick(5,33723333333333)
+[31/07/2026 18:56:22] : tProtTela_Tick(5,3401) -> Entrou na protecao de tela
+[31/07/2026 18:56:27] : tProtTela_Tick(5,42056666666667)
+[31/07/2026 18:56:27] : tProtTela_Tick(5,4237) -> Entrou na protecao de tela
+[31/07/2026 18:56:32] : tProtTela_Tick(5,5039)
+[31/07/2026 18:56:32] : tProtTela_Tick(5,50703333333333) -> Entrou na protecao de tela
+[31/07/2026 18:56:37] : tProtTela_Tick(5,58723333333333)
+[31/07/2026 18:56:37] : tProtTela_Tick(5,59036666666667) -> Entrou na protecao de tela
+[31/07/2026 18:56:42] : tProtTela_Tick(5,67056666666667)
+[31/07/2026 18:56:42] : tProtTela_Tick(5,6737) -> Entrou na protecao de tela
+[31/07/2026 18:56:47] : tProtTela_Tick(5,7539)
+[31/07/2026 18:56:47] : tProtTela_Tick(5,75728333333333) -> Entrou na protecao de tela
+[31/07/2026 18:56:52] : tProtTela_Tick(5,83723333333333)
+[31/07/2026 18:56:52] : tProtTela_Tick(5,84061666666667) -> Entrou na protecao de tela
+[31/07/2026 18:56:57] : tProtTela_Tick(5,92056666666667)
+[31/07/2026 18:56:57] : tProtTela_Tick(5,92395) -> Entrou na protecao de tela
+[31/07/2026 18:57:02] : tProtTela_Tick(6,0039)
+[31/07/2026 18:57:02] : tProtTela_Tick(6,00755) -> Entrou na protecao de tela
+[31/07/2026 18:57:07] : tProtTela_Tick(6,08723333333333)
+[31/07/2026 18:57:07] : tProtTela_Tick(6,09088333333333) -> Entrou na protecao de tela
+[31/07/2026 18:57:12] : tProtTela_Tick(6,17056666666667)
+[31/07/2026 18:57:12] : tProtTela_Tick(6,17448333333333) -> Entrou na protecao de tela
+[31/07/2026 18:57:17] : tProtTela_Tick(6,2539)
+[31/07/2026 18:57:17] : tProtTela_Tick(6,25755) -> Entrou na protecao de tela
+[31/07/2026 18:57:22] : tProtTela_Tick(6,33723333333333)
+[31/07/2026 18:57:22] : tProtTela_Tick(6,34088333333333) -> Entrou na protecao de tela
+[31/07/2026 18:57:27] : tProtTela_Tick(6,42056666666667)
+[31/07/2026 18:57:27] : tProtTela_Tick(6,42448333333333) -> Entrou na protecao de tela
+[31/07/2026 18:57:32] : tProtTela_Tick(6,5039)
+[31/07/2026 18:57:32] : tProtTela_Tick(6,50781666666667) -> Entrou na protecao de tela
+[31/07/2026 18:57:37] : tProtTela_Tick(6,58723333333333)
+[31/07/2026 18:57:37] : tProtTela_Tick(6,59115) -> Entrou na protecao de tela
+[31/07/2026 18:57:42] : tProtTela_Tick(6,67056666666667)
+[31/07/2026 18:57:42] : tProtTela_Tick(6,67448333333333) -> Entrou na protecao de tela
+[31/07/2026 18:57:47] : tProtTela_Tick(6,7539)
+[31/07/2026 18:57:47] : tProtTela_Tick(6,75806666666667) -> Entrou na protecao de tela
+[31/07/2026 18:57:52] : tProtTela_Tick(6,83723333333333)
+[31/07/2026 18:57:52] : tProtTela_Tick(6,8414) -> Entrou na protecao de tela
+[31/07/2026 18:57:57] : tProtTela_Tick(6,92056666666667)
+[31/07/2026 18:57:57] : tProtTela_Tick(6,92473333333333) -> Entrou na protecao de tela
+[31/07/2026 18:58:02] : tProtTela_Tick(7,0039)
+[31/07/2026 18:58:02] : tProtTela_Tick(7,00833333333333) -> Entrou na protecao de tela
+[31/07/2026 18:58:07] : tProtTela_Tick(7,08723333333333)
+[31/07/2026 18:58:07] : tProtTela_Tick(7,09166666666667) -> Entrou na protecao de tela
+[31/07/2026 18:58:12] : tProtTela_Tick(7,17056666666667)
+[31/07/2026 18:58:12] : tProtTela_Tick(7,17525) -> Entrou na protecao de tela
+[31/07/2026 18:58:17] : tProtTela_Tick(7,2539)
+[31/07/2026 18:58:17] : tProtTela_Tick(7,25885) -> Entrou na protecao de tela
+[31/07/2026 18:58:22] : tProtTela_Tick(7,33723333333333)
+[31/07/2026 18:58:22] : tProtTela_Tick(7,34166666666667) -> Entrou na protecao de tela
+[31/07/2026 18:58:27] : tProtTela_Tick(7,42056666666667)
+[31/07/2026 18:58:27] : tProtTela_Tick(7,425) -> Entrou na protecao de tela
+[31/07/2026 18:58:32] : tProtTela_Tick(7,5039)
+[31/07/2026 18:58:32] : tProtTela_Tick(7,50885) -> Entrou na protecao de tela
+[31/07/2026 18:58:37] : tProtTela_Tick(7,58723333333333)
+[31/07/2026 18:58:37] : tProtTela_Tick(7,59191666666667) -> Entrou na protecao de tela
+[31/07/2026 18:58:42] : tProtTela_Tick(7,67056666666667)
+[31/07/2026 18:58:42] : tProtTela_Tick(7,67525) -> Entrou na protecao de tela
+[31/07/2026 18:58:47] : tProtTela_Tick(7,7539)
+[31/07/2026 18:58:47] : tProtTela_Tick(7,75885) -> Entrou na protecao de tela
+[31/07/2026 18:58:52] : tProtTela_Tick(7,83723333333333)
+[31/07/2026 18:58:52] : tProtTela_Tick(7,84218333333333) -> Entrou na protecao de tela
+[31/07/2026 18:58:57] : tProtTela_Tick(7,92056666666667)
+[31/07/2026 18:58:57] : tProtTela_Tick(7,92551666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:02] : tProtTela_Tick(8,0039)
+[31/07/2026 18:59:02] : tProtTela_Tick(8,00911666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:07] : tProtTela_Tick(8,08723333333333)
+[31/07/2026 18:59:07] : tProtTela_Tick(8,09245) -> Entrou na protecao de tela
+[31/07/2026 18:59:12] : tProtTela_Tick(8,17056666666667)
+[31/07/2026 18:59:12] : tProtTela_Tick(8,17578333333333) -> Entrou na protecao de tela
+[31/07/2026 18:59:17] : tProtTela_Tick(8,2539)
+[31/07/2026 18:59:17] : tProtTela_Tick(8,25936666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:22] : tProtTela_Tick(8,33723333333333)
+[31/07/2026 18:59:22] : tProtTela_Tick(8,34296666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:27] : tProtTela_Tick(8,42056666666667)
+[31/07/2026 18:59:27] : tProtTela_Tick(8,42656666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:32] : tProtTela_Tick(8,5039)
+[31/07/2026 18:59:32] : tProtTela_Tick(8,50963333333333) -> Entrou na protecao de tela
+[31/07/2026 18:59:37] : tProtTela_Tick(8,58723333333333)
+[31/07/2026 18:59:37] : tProtTela_Tick(8,59296666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:42] : tProtTela_Tick(8,67056666666667)
+[31/07/2026 18:59:42] : tProtTela_Tick(8,67603333333333) -> Entrou na protecao de tela
+[31/07/2026 18:59:47] : tProtTela_Tick(8,7539)
+[31/07/2026 18:59:47] : tProtTela_Tick(8,7599) -> Entrou na protecao de tela
+[31/07/2026 18:59:52] : tProtTela_Tick(8,83723333333333)
+[31/07/2026 18:59:52] : tProtTela_Tick(8,84296666666667) -> Entrou na protecao de tela
+[31/07/2026 18:59:57] : tProtTela_Tick(8,92056666666667)
+[31/07/2026 18:59:57] : tProtTela_Tick(8,92656666666667) -> Entrou na protecao de tela
+[31/07/2026 19:00:02] : tProtTela_Tick(9,0039)
+[31/07/2026 19:00:02] : tProtTela_Tick(9,01015) -> Entrou na protecao de tela
+[31/07/2026 19:00:07] : tProtTela_Tick(9,08723333333333)
+[31/07/2026 19:00:07] : tProtTela_Tick(9,09348333333333) -> Entrou na protecao de tela
+[31/07/2026 19:00:12] : tProtTela_Tick(9,17056666666667)
+[31/07/2026 19:00:12] : tProtTela_Tick(9,17656666666667) -> Entrou na protecao de tela
+[31/07/2026 19:00:17] : tProtTela_Tick(9,2539)
+[31/07/2026 19:00:17] : tProtTela_Tick(9,26015) -> Entrou na protecao de tela
+[31/07/2026 19:00:22] : tProtTela_Tick(9,33723333333333)
+[31/07/2026 19:00:22] : tProtTela_Tick(9,34426666666667) -> Entrou na protecao de tela
+[31/07/2026 19:00:27] : tProtTela_Tick(9,42056666666667)
+[31/07/2026 19:00:27] : tProtTela_Tick(9,42733333333333) -> Entrou na protecao de tela
+[31/07/2026 19:00:32] : tProtTela_Tick(9,5039)
+[31/07/2026 19:00:32] : tProtTela_Tick(9,51066666666667) -> Entrou na protecao de tela
+[31/07/2026 19:00:37] : tProtTela_Tick(9,58723333333333)
+[31/07/2026 19:00:37] : tProtTela_Tick(9,59375) -> Entrou na protecao de tela
+[31/07/2026 19:00:42] : tProtTela_Tick(9,67056666666667)
+[31/07/2026 19:00:42] : tProtTela_Tick(9,67733333333333) -> Entrou na protecao de tela
+[31/07/2026 19:00:47] : tProtTela_Tick(9,75416666666667)
+[31/07/2026 19:00:47] : tProtTela_Tick(9,76093333333333) -> Entrou na protecao de tela
+[31/07/2026 19:00:52] : tProtTela_Tick(9,83775)
+[31/07/2026 19:00:52] : tProtTela_Tick(9,84453333333333) -> Entrou na protecao de tela
+[31/07/2026 19:00:57] : tProtTela_Tick(9,92108333333333)
+[31/07/2026 19:00:57] : tProtTela_Tick(9,92786666666667) -> Entrou na protecao de tela
+[31/07/2026 19:01:02] : tProtTela_Tick(10,0044166666667)
+[31/07/2026 19:01:02] : tProtTela_Tick(10,01145) -> Entrou na protecao de tela
+[31/07/2026 19:01:07] : tProtTela_Tick(10,08775)
+[31/07/2026 19:01:07] : tProtTela_Tick(10,0945333333333) -> Entrou na protecao de tela
+[31/07/2026 19:01:12] : tProtTela_Tick(10,1710833333333)
+[31/07/2026 19:01:12] : tProtTela_Tick(10,1781166666667) -> Entrou na protecao de tela
+[31/07/2026 19:01:17] : tProtTela_Tick(10,2544166666667)
+[31/07/2026 19:01:17] : tProtTela_Tick(10,26145) -> Entrou na protecao de tela
+[31/07/2026 19:01:22] : tProtTela_Tick(10,33775)
+[31/07/2026 19:01:22] : tProtTela_Tick(10,34505) -> Entrou na protecao de tela
+[31/07/2026 19:01:27] : tProtTela_Tick(10,4210833333333)
+[31/07/2026 19:01:27] : tProtTela_Tick(10,42865) -> Entrou na protecao de tela
+[31/07/2026 19:01:32] : tProtTela_Tick(10,5044166666667)
+[31/07/2026 19:01:32] : tProtTela_Tick(10,5125) -> Entrou na protecao de tela
+[31/07/2026 19:01:37] : tProtTela_Tick(10,5880166666667)
+[31/07/2026 19:01:37] : tProtTela_Tick(10,5955666666667) -> Entrou na protecao de tela
+[31/07/2026 19:01:42] : tProtTela_Tick(10,67135)
+[31/07/2026 19:01:42] : tProtTela_Tick(10,6789) -> Entrou na protecao de tela
+[31/07/2026 19:01:47] : tProtTela_Tick(10,75495)
+[31/07/2026 19:01:47] : tProtTela_Tick(10,7625) -> Entrou na protecao de tela
+[31/07/2026 19:01:52] : tProtTela_Tick(10,8385333333333)
+[31/07/2026 19:01:52] : tProtTela_Tick(10,8460833333333) -> Entrou na protecao de tela
+[31/07/2026 19:01:57] : tProtTela_Tick(10,9218666666667)
+[31/07/2026 19:01:57] : tProtTela_Tick(10,9296833333333) -> Entrou na protecao de tela
+[31/07/2026 19:02:02] : tProtTela_Tick(11,0052)
+[31/07/2026 19:02:02] : tProtTela_Tick(11,0130166666667) -> Entrou na protecao de tela
+[31/07/2026 19:02:07] : tProtTela_Tick(11,0885333333333)
+[31/07/2026 19:02:07] : tProtTela_Tick(11,0966166666667) -> Entrou na protecao de tela
+[31/07/2026 19:02:12] : tProtTela_Tick(11,1718666666667)
+[31/07/2026 19:02:12] : tProtTela_Tick(11,1796833333333) -> Entrou na protecao de tela
+[31/07/2026 19:02:17] : tProtTela_Tick(11,2552)
+[31/07/2026 19:02:17] : tProtTela_Tick(11,2635333333333) -> Entrou na protecao de tela
+[31/07/2026 19:02:22] : tProtTela_Tick(11,3385333333333)
+[31/07/2026 19:02:22] : tProtTela_Tick(11,3468666666667) -> Entrou na protecao de tela
+[31/07/2026 19:02:27] : tProtTela_Tick(11,4218666666667)
+[31/07/2026 19:02:27] : tProtTela_Tick(11,42995) -> Entrou na protecao de tela
+[31/07/2026 19:02:32] : tProtTela_Tick(11,5052)
+[31/07/2026 19:02:32] : tProtTela_Tick(11,5135333333333) -> Entrou na protecao de tela
+[31/07/2026 19:02:37] : tProtTela_Tick(11,5885333333333)
+[31/07/2026 19:02:38] : tProtTela_Tick(11,59765) -> Entrou na protecao de tela
+[31/07/2026 19:02:42] : tProtTela_Tick(11,6718666666667)
+[31/07/2026 19:02:42] : tProtTela_Tick(11,6804666666667) -> Entrou na protecao de tela
+[31/07/2026 19:02:47] : tProtTela_Tick(11,7554666666667)
+[31/07/2026 19:02:47] : tProtTela_Tick(11,7643166666667) -> Entrou na protecao de tela
+[31/07/2026 19:02:52] : tProtTela_Tick(11,8388)
+[31/07/2026 19:02:52] : tProtTela_Tick(11,84765) -> Entrou na protecao de tela
+[31/07/2026 19:02:57] : tProtTela_Tick(11,9224)
+[31/07/2026 19:02:58] : tProtTela_Tick(11,93125) -> Entrou na protecao de tela
+[31/07/2026 19:03:02] : tProtTela_Tick(12,0057333333333)
+[31/07/2026 19:03:03] : tProtTela_Tick(12,0145833333333) -> Entrou na protecao de tela
+[31/07/2026 19:03:07] : tProtTela_Tick(12,0893166666667)
+[31/07/2026 19:03:08] : tProtTela_Tick(12,0984333333333) -> Entrou na protecao de tela
+[31/07/2026 19:03:12] : tProtTela_Tick(12,17265)
+[31/07/2026 19:03:13] : tProtTela_Tick(12,1817666666667) -> Entrou na protecao de tela
+[31/07/2026 19:03:17] : tProtTela_Tick(12,2559833333333)
+[31/07/2026 19:03:18] : tProtTela_Tick(12,2653666666667) -> Entrou na protecao de tela
+[31/07/2026 19:03:22] : tProtTela_Tick(12,3393166666667)
+[31/07/2026 19:03:23] : tProtTela_Tick(12,3484333333333) -> Entrou na protecao de tela
+[31/07/2026 19:03:27] : tProtTela_Tick(12,42265)
+[31/07/2026 19:03:28] : tProtTela_Tick(12,4320333333333) -> Entrou na protecao de tela
+[31/07/2026 19:03:32] : tProtTela_Tick(12,5059833333333)
+[31/07/2026 19:03:33] : tProtTela_Tick(12,5153666666667) -> Entrou na protecao de tela
+[31/07/2026 19:03:37] : tProtTela_Tick(12,5893166666667)
+[31/07/2026 19:03:38] : tProtTela_Tick(12,5987) -> Entrou na protecao de tela
+[31/07/2026 19:03:42] : tProtTela_Tick(12,67265)
+[31/07/2026 19:03:43] : tProtTela_Tick(12,68385) -> Entrou na protecao de tela
+[31/07/2026 19:03:47] : tProtTela_Tick(12,7559833333333)
+[31/07/2026 19:03:48] : tProtTela_Tick(12,7653666666667) -> Entrou na protecao de tela
+[31/07/2026 19:03:52] : tProtTela_Tick(12,8393166666667)
+[31/07/2026 19:03:53] : tProtTela_Tick(12,85) -> Entrou na protecao de tela
+[31/07/2026 19:03:57] : tProtTela_Tick(12,92265)
+[31/07/2026 19:03:58] : tProtTela_Tick(12,9330666666667) -> Entrou na protecao de tela
+[31/07/2026 19:04:02] : tProtTela_Tick(13,0059833333333)
+[31/07/2026 19:04:03] : tProtTela_Tick(13,01615) -> Entrou na protecao de tela
+[31/07/2026 19:04:07] : tProtTela_Tick(13,0893166666667)
+[31/07/2026 19:04:08] : tProtTela_Tick(13,0994833333333) -> Entrou na protecao de tela
+[31/07/2026 19:04:12] : tProtTela_Tick(13,17265)
+[31/07/2026 19:04:13] : tProtTela_Tick(13,1830666666667) -> Entrou na protecao de tela
+[31/07/2026 19:04:17] : tProtTela_Tick(13,2559833333333)
+[31/07/2026 19:04:18] : tProtTela_Tick(13,26615) -> Entrou na protecao de tela
+[31/07/2026 19:04:22] : tProtTela_Tick(13,3393166666667)
+[31/07/2026 19:04:23] : tProtTela_Tick(13,3497333333333) -> Entrou na protecao de tela
+[31/07/2026 19:04:27] : tProtTela_Tick(13,42265)
+[31/07/2026 19:04:28] : tProtTela_Tick(13,4333333333333) -> Entrou na protecao de tela
+[31/07/2026 19:04:32] : tProtTela_Tick(13,5059833333333)
+[31/07/2026 19:04:33] : tProtTela_Tick(13,5166666666667) -> Entrou na protecao de tela
+[31/07/2026 19:04:37] : tProtTela_Tick(13,5895833333333)
+[31/07/2026 19:04:38] : tProtTela_Tick(13,60025) -> Entrou na protecao de tela
+[31/07/2026 19:04:42] : tProtTela_Tick(13,6729166666667)
+[31/07/2026 19:04:43] : tProtTela_Tick(13,6835833333333) -> Entrou na protecao de tela
+[31/07/2026 19:04:47] : tProtTela_Tick(13,7565)
+[31/07/2026 19:04:48] : tProtTela_Tick(13,7679666666667) -> Entrou na protecao de tela
+[31/07/2026 19:04:52] : tProtTela_Tick(13,8398333333333)
+[31/07/2026 19:04:53] : tProtTela_Tick(13,8526) -> Entrou na protecao de tela
+[31/07/2026 19:04:57] : tProtTela_Tick(13,9231666666667)
+[31/07/2026 19:04:58] : tProtTela_Tick(13,9343666666667) -> Entrou na protecao de tela
+[31/07/2026 19:05:02] : tProtTela_Tick(14,0065)
+[31/07/2026 19:05:03] : tProtTela_Tick(14,0179666666667) -> Entrou na protecao de tela
+[31/07/2026 19:05:07] : tProtTela_Tick(14,0898333333333)
+[31/07/2026 19:05:08] : tProtTela_Tick(14,1010333333333) -> Entrou na protecao de tela
+[31/07/2026 19:05:12] : tProtTela_Tick(14,1731666666667)
+[31/07/2026 19:05:13] : tProtTela_Tick(14,1849) -> Entrou na protecao de tela
+[31/07/2026 19:05:17] : tProtTela_Tick(14,2565)
+[31/07/2026 19:05:18] : tProtTela_Tick(14,2677) -> Entrou na protecao de tela
+[31/07/2026 19:05:22] : tProtTela_Tick(14,3398333333333)
+[31/07/2026 19:05:23] : tProtTela_Tick(14,3515666666667) -> Entrou na protecao de tela
+[31/07/2026 19:05:27] : tProtTela_Tick(14,4231666666667)
+[31/07/2026 19:05:28] : tProtTela_Tick(14,4346333333333) -> Entrou na protecao de tela
+[31/07/2026 19:05:32] : tProtTela_Tick(14,5065)
+[31/07/2026 19:05:33] : tProtTela_Tick(14,5184833333333) -> Entrou na protecao de tela
+[31/07/2026 19:05:37] : tProtTela_Tick(14,5898333333333)
+[31/07/2026 19:05:38] : tProtTela_Tick(14,6015666666667) -> Entrou na protecao de tela
+[31/07/2026 19:05:42] : tProtTela_Tick(14,6731666666667)
+[31/07/2026 19:05:43] : tProtTela_Tick(14,6854166666667) -> Entrou na protecao de tela
+[31/07/2026 19:05:47] : tProtTela_Tick(14,7565)
+[31/07/2026 19:05:48] : tProtTela_Tick(14,7682333333333) -> Entrou na protecao de tela
+[31/07/2026 19:05:52] : tProtTela_Tick(14,8398333333333)
+[31/07/2026 19:05:53] : tProtTela_Tick(14,85495) -> Entrou na protecao de tela
+[31/07/2026 19:05:57] : tProtTela_Tick(14,9231666666667)
+[31/07/2026 19:05:58] : tProtTela_Tick(14,9359333333333) -> Entrou na protecao de tela
+[31/07/2026 19:06:02] : tProtTela_Tick(15,0065)
+[31/07/2026 19:06:03] : tProtTela_Tick(15,0192666666667) -> Entrou na protecao de tela
+[31/07/2026 19:06:07] : tProtTela_Tick(15,0898333333333)
+[31/07/2026 19:06:08] : tProtTela_Tick(15,1026) -> Entrou na protecao de tela
+[31/07/2026 19:06:12] : tProtTela_Tick(15,1731666666667)
+[31/07/2026 19:06:13] : tProtTela_Tick(15,1859333333333) -> Entrou na protecao de tela
+[31/07/2026 19:06:17] : tProtTela_Tick(15,2565)
+[31/07/2026 19:06:18] : tProtTela_Tick(15,2684833333333) -> Entrou na protecao de tela
+[31/07/2026 19:06:22] : tProtTela_Tick(15,3398333333333)
+[31/07/2026 19:06:23] : tProtTela_Tick(15,3526) -> Entrou na protecao de tela
+[31/07/2026 19:06:27] : tProtTela_Tick(15,4231666666667)
+[31/07/2026 19:06:28] : tProtTela_Tick(15,4354166666667) -> Entrou na protecao de tela
+[31/07/2026 19:06:32] : tProtTela_Tick(15,5065)
+[31/07/2026 19:06:33] : tProtTela_Tick(15,5195333333333) -> Entrou na protecao de tela
+[31/07/2026 19:06:37] : tProtTela_Tick(15,5898333333333)
+[31/07/2026 19:06:38] : tProtTela_Tick(15,6026) -> Entrou na protecao de tela
+[31/07/2026 19:06:42] : tProtTela_Tick(15,6731666666667)
+[31/07/2026 19:06:43] : tProtTela_Tick(15,6862) -> Entrou na protecao de tela
+[31/07/2026 19:06:47] : tProtTela_Tick(15,7565)
+[31/07/2026 19:06:48] : tProtTela_Tick(15,7695333333333) -> Entrou na protecao de tela
+[31/07/2026 19:06:52] : tProtTela_Tick(15,8398333333333)
+[31/07/2026 19:06:53] : tProtTela_Tick(15,8541666666667) -> Entrou na protecao de tela
+[31/07/2026 19:06:57] : tProtTela_Tick(15,9231666666667)
+[31/07/2026 19:06:58] : tProtTela_Tick(15,9380166666667) -> Entrou na protecao de tela
+[31/07/2026 19:07:02] : tProtTela_Tick(16,0067666666667)
+[31/07/2026 19:07:03] : tProtTela_Tick(16,0205666666667) -> Entrou na protecao de tela
+[31/07/2026 19:07:07] : tProtTela_Tick(16,0901)
+[31/07/2026 19:07:08] : tProtTela_Tick(16,1039) -> Entrou na protecao de tela
+[31/07/2026 19:07:12] : tProtTela_Tick(16,1737)
+[31/07/2026 19:07:13] : tProtTela_Tick(16,1898333333333) -> Entrou na protecao de tela
+[31/07/2026 19:07:17] : tProtTela_Tick(16,2572833333333)
+[31/07/2026 19:07:18] : tProtTela_Tick(16,2705666666667) -> Entrou na protecao de tela
+[31/07/2026 19:07:22] : tProtTela_Tick(16,3406166666667)
+[31/07/2026 19:07:23] : tProtTela_Tick(16,3541666666667) -> Entrou na protecao de tela
+[31/07/2026 19:07:27] : tProtTela_Tick(16,42395)
+[31/07/2026 19:07:28] : tProtTela_Tick(16,43775) -> Entrou na protecao de tela
+[31/07/2026 19:07:32] : tProtTela_Tick(16,5072833333333)
+[31/07/2026 19:07:33] : tProtTela_Tick(16,5210833333333) -> Entrou na protecao de tela
+[31/07/2026 19:07:37] : tProtTela_Tick(16,5906166666667)
+[31/07/2026 19:07:38] : tProtTela_Tick(16,60495) -> Entrou na protecao de tela
+[31/07/2026 19:07:42] : tProtTela_Tick(16,67395)
+[31/07/2026 19:07:43] : tProtTela_Tick(16,68775) -> Entrou na protecao de tela
+[31/07/2026 19:07:47] : tProtTela_Tick(16,7572833333333)
+[31/07/2026 19:07:48] : tProtTela_Tick(16,7716166666667) -> Entrou na protecao de tela
+[31/07/2026 19:07:52] : tProtTela_Tick(16,8406166666667)
+[31/07/2026 19:07:53] : tProtTela_Tick(16,85495) -> Entrou na protecao de tela
+[31/07/2026 19:07:57] : tProtTela_Tick(16,92395)
+[31/07/2026 19:07:58] : tProtTela_Tick(16,9390666666667) -> Entrou na protecao de tela
+[31/07/2026 19:08:03] : tProtTela_Tick(17,0072833333333)
+[31/07/2026 19:08:04] : tProtTela_Tick(17,0257833333333) -> Entrou na protecao de tela
+[31/07/2026 19:08:07] : tProtTela_Tick(17,0906166666667)
+[31/07/2026 19:08:08] : tProtTela_Tick(17,10625) -> Entrou na protecao de tela
+[31/07/2026 19:08:13] : tProtTela_Tick(17,17395)
+[31/07/2026 19:08:14] : tProtTela_Tick(17,1914) -> Entrou na protecao de tela
+[31/07/2026 19:08:17] : tProtTela_Tick(17,2572833333333)
+[31/07/2026 19:08:18] : tProtTela_Tick(17,2721333333333) -> Entrou na protecao de tela
+[31/07/2026 19:08:22] : tProtTela_Tick(17,3406166666667)
+[31/07/2026 19:08:23] : tProtTela_Tick(17,3559833333333) -> Entrou na protecao de tela
+[31/07/2026 19:08:27] : tProtTela_Tick(17,4242166666667)
+[31/07/2026 19:08:28] : tProtTela_Tick(17,4388) -> Entrou na protecao de tela
+[31/07/2026 19:08:32] : tProtTela_Tick(17,5078166666667)
+[31/07/2026 19:08:33] : tProtTela_Tick(17,5229166666667) -> Entrou na protecao de tela
+[31/07/2026 19:08:37] : tProtTela_Tick(17,5914)
+[31/07/2026 19:08:38] : tProtTela_Tick(17,6067666666667) -> Entrou na protecao de tela
+[31/07/2026 19:08:42] : tProtTela_Tick(17,6747333333333)
+[31/07/2026 19:08:43] : tProtTela_Tick(17,6901) -> Entrou na protecao de tela
+[31/07/2026 19:08:48] : tProtTela_Tick(17,7580666666667)
+[31/07/2026 19:08:48] : tProtTela_Tick(17,7734333333333) -> Entrou na protecao de tela
+[31/07/2026 19:08:52] : tProtTela_Tick(17,8414)
+[31/07/2026 19:08:53] : tProtTela_Tick(17,8565) -> Entrou na protecao de tela
+[31/07/2026 19:08:58] : tProtTela_Tick(17,925)
+[31/07/2026 19:08:58] : tProtTela_Tick(17,9401) -> Entrou na protecao de tela
+[31/07/2026 19:09:03] : tProtTela_Tick(18,0083333333333)
+[31/07/2026 19:09:03] : tProtTela_Tick(18,0242166666667) -> Entrou na protecao de tela
+[31/07/2026 19:09:08] : tProtTela_Tick(18,0916666666667)
+[31/07/2026 19:09:09] : tProtTela_Tick(18,1072833333333) -> Entrou na protecao de tela
+[31/07/2026 19:09:13] : tProtTela_Tick(18,175)
+[31/07/2026 19:09:14] : tProtTela_Tick(18,19245) -> Entrou na protecao de tela
+[31/07/2026 19:09:18] : tProtTela_Tick(18,2583333333333)
+[31/07/2026 19:09:19] : tProtTela_Tick(18,2744833333333) -> Entrou na protecao de tela
+[31/07/2026 19:09:23] : tProtTela_Tick(18,3419166666667)
+[31/07/2026 19:09:24] : tProtTela_Tick(18,3578166666667) -> Entrou na protecao de tela
+[31/07/2026 19:09:28] : tProtTela_Tick(18,42525)
+[31/07/2026 19:09:29] : tProtTela_Tick(18,44115) -> Entrou na protecao de tela
+[31/07/2026 19:09:33] : tProtTela_Tick(18,5085833333333)
+[31/07/2026 19:09:34] : tProtTela_Tick(18,525) -> Entrou na protecao de tela
+[31/07/2026 19:09:38] : tProtTela_Tick(18,5919166666667)
+[31/07/2026 19:09:39] : tProtTela_Tick(18,6080666666667) -> Entrou na protecao de tela
+[31/07/2026 19:09:43] : tProtTela_Tick(18,67525)
+[31/07/2026 19:09:44] : tProtTela_Tick(18,6916666666667) -> Entrou na protecao de tela
+[31/07/2026 19:09:48] : tProtTela_Tick(18,7585833333333)
+[31/07/2026 19:09:49] : tProtTela_Tick(18,77525) -> Entrou na protecao de tela
+[31/07/2026 19:09:53] : tProtTela_Tick(18,8419166666667)
+[31/07/2026 19:09:54] : tProtTela_Tick(18,8585833333333) -> Entrou na protecao de tela
+[31/07/2026 19:09:58] : tProtTela_Tick(18,92525)
+[31/07/2026 19:09:59] : tProtTela_Tick(18,9419166666667) -> Entrou na protecao de tela
+[31/07/2026 19:10:03] : tProtTela_Tick(19,0085833333333)
+[31/07/2026 19:10:04] : tProtTela_Tick(19,0263) -> Entrou na protecao de tela
+[31/07/2026 19:10:08] : tProtTela_Tick(19,0919166666667)
+[31/07/2026 19:10:09] : tProtTela_Tick(19,1091166666667) -> Entrou na protecao de tela
+[31/07/2026 19:10:13] : tProtTela_Tick(19,17525)
+[31/07/2026 19:10:14] : tProtTela_Tick(19,1929666666667) -> Entrou na protecao de tela
+[31/07/2026 19:10:18] : tProtTela_Tick(19,2585833333333)
+[31/07/2026 19:10:19] : tProtTela_Tick(19,2776) -> Entrou na protecao de tela
+[31/07/2026 19:10:23] : tProtTela_Tick(19,3419166666667)
+[31/07/2026 19:10:24] : tProtTela_Tick(19,36015) -> Entrou na protecao de tela
+[31/07/2026 19:10:28] : tProtTela_Tick(19,42525)
+[31/07/2026 19:10:29] : tProtTela_Tick(19,4432333333333) -> Entrou na protecao de tela
+[31/07/2026 19:10:33] : tProtTela_Tick(19,5085833333333)
+[31/07/2026 19:10:34] : tProtTela_Tick(19,5270833333333) -> Entrou na protecao de tela
+[31/07/2026 19:10:38] : tProtTela_Tick(19,5919166666667)
+[31/07/2026 19:10:39] : tProtTela_Tick(19,6099) -> Entrou na protecao de tela
+[31/07/2026 19:10:43] : tProtTela_Tick(19,67525)
+[31/07/2026 19:10:44] : tProtTela_Tick(19,6932333333333) -> Entrou na protecao de tela
+[31/07/2026 19:10:48] : tProtTela_Tick(19,7585833333333)
+[31/07/2026 19:10:49] : tProtTela_Tick(19,7765666666667) -> Entrou na protecao de tela
+[31/07/2026 19:10:53] : tProtTela_Tick(19,8419166666667)
+[31/07/2026 19:10:54] : tProtTela_Tick(19,86015) -> Entrou na protecao de tela
+[31/07/2026 19:10:58] : tProtTela_Tick(19,92525)
+[31/07/2026 19:10:59] : tProtTela_Tick(19,94375) -> Entrou na protecao de tela
+[31/07/2026 19:11:03] : tProtTela_Tick(20,00885)
+[31/07/2026 19:11:04] : tProtTela_Tick(20,0268166666667) -> Entrou na protecao de tela
+[31/07/2026 19:11:08] : tProtTela_Tick(0,0013)
+[31/07/2026 19:11:13] : tProtTela_Tick(0,0255166666666667)
+[31/07/2026 19:11:18] : tProtTela_Tick(0,0013)
+[31/07/2026 19:11:23] : tProtTela_Tick(0,000533333333333333)
+[31/07/2026 19:11:28] : tProtTela_Tick(0,000266666666666667)
+[31/07/2026 19:11:33] : tProtTela_Tick(0,00233333333333333)
+[31/07/2026 19:22:02] : <---------------------------------------------------->
+[31/07/2026 19:22:02] : [Info] frmMain_Load()  -> 31/07/2026 19:22:02
+[31/07/2026 19:22:02] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 19:22:02] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 19:22:02] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 19:22:02] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 19:22:02] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 19:22:08] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 19:22:08] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 19:22:08] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 19:22:08] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 19:22:08] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 19:22:13] : tProtTela_Tick(0,0859333333333333)
+[31/07/2026 19:22:18] : tProtTela_Tick(0,169266666666667)
+[31/07/2026 19:22:23] : tProtTela_Tick(0,00025)
+[31/07/2026 19:23:56] : <---------------------------------------------------->
+[31/07/2026 19:23:56] : [Info] frmMain_Load()  -> 31/07/2026 19:23:56
+[31/07/2026 19:23:56] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 19:23:56] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 19:23:56] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 19:23:56] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 19:23:56] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 19:23:59] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 19:23:59] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 19:24:00] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 19:24:00] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 19:24:00] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 19:24:01] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:24:08] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:24:11] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:24:13] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:24:16] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:24:19] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:26:51] : tProtTela_Tick(0,00025)
+[31/07/2026 19:26:56] : tProtTela_Tick(0,00311666666666667)
+[31/07/2026 19:27:01] : tProtTela_Tick(0,0151)
+[31/07/2026 19:27:06] : tProtTela_Tick(0,07395)
+[31/07/2026 19:27:11] : tProtTela_Tick(0,157283333333333)
+[31/07/2026 19:27:16] : tProtTela_Tick(0,00598333333333333)
+[31/07/2026 19:27:21] : tProtTela_Tick(0,00103333333333333)
+[31/07/2026 19:27:26] : tProtTela_Tick(0,00963333333333333)
+[31/07/2026 19:27:31] : tProtTela_Tick(0,00155)
+[31/07/2026 19:27:36] : tProtTela_Tick(0,0315)
+[31/07/2026 19:27:38] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:27:48] : tProtTela_Tick(0,000266666666666667)
+[31/07/2026 19:27:53] : tProtTela_Tick(0,0461)
+[31/07/2026 19:27:58] : tProtTela_Tick(0,129433333333333)
+[31/07/2026 19:28:03] : tProtTela_Tick(0,212766666666667)
+[31/07/2026 19:28:08] : tProtTela_Tick(0,2961)
+[31/07/2026 19:28:13] : tProtTela_Tick(0,379433333333333)
+[31/07/2026 19:28:18] : tProtTela_Tick(0,462766666666667)
+[31/07/2026 19:28:23] : tProtTela_Tick(0,000266666666666667)
+[31/07/2026 19:28:28] : tProtTela_Tick(0,000266666666666667)
+[31/07/2026 19:28:29] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:28:33] : tProtTela_Tick(0,025)
+[31/07/2026 19:28:33] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:28:37] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:29:01] : tProtTela_Tick(0,000266666666666667)
+[31/07/2026 19:29:06] : tProtTela_Tick(0,0489666666666667)
+[31/07/2026 19:29:11] : tProtTela_Tick(0,132566666666667)
+[31/07/2026 19:29:15] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:31:34] : tProtTela_Tick(0,0815166666666667)
+[31/07/2026 19:31:39] : tProtTela_Tick(0,16485)
+[31/07/2026 19:31:44] : tProtTela_Tick(0,248433333333333)
+[31/07/2026 19:31:49] : tProtTela_Tick(0,332033333333333)
+[31/07/2026 19:31:51] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 19:32:02] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[31/07/2026 19:32:03] : tProtTela_Tick(0,0145833333333333)
+[31/07/2026 19:32:04] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 586  -  Tempo de consulta 1441 ms
+[31/07/2026 19:32:08] : tProtTela_Tick(0,00181666666666667)
+[31/07/2026 19:32:13] : tProtTela_Tick(0,00025)
+[31/07/2026 19:32:18] : tProtTela_Tick(0,0385333333333333)
+[31/07/2026 19:32:23] : tProtTela_Tick(0,0578)
+[31/07/2026 19:32:28] : tProtTela_Tick(0,141133333333333)
+[31/07/2026 19:32:33] : tProtTela_Tick(0,224466666666667)
+[31/07/2026 19:32:38] : tProtTela_Tick(0,02785)
+[31/07/2026 19:32:43] : tProtTela_Tick(0,111183333333333)
+[31/07/2026 19:32:48] : tProtTela_Tick(0,194516666666667)
+[31/07/2026 19:32:53] : tProtTela_Tick(0,05755)
+[31/07/2026 19:32:58] : tProtTela_Tick(0,140883333333333)
+[31/07/2026 19:33:03] : tProtTela_Tick(0,224216666666667)
+[31/07/2026 19:33:08] : tProtTela_Tick(0,30755)
+[31/07/2026 19:33:13] : tProtTela_Tick(0,0104166666666667)
+[31/07/2026 19:33:18] : tProtTela_Tick(0,00025)
+[31/07/2026 19:33:23] : tProtTela_Tick(0,00025)
+[31/07/2026 19:33:28] : tProtTela_Tick(0,00546666666666667)
+[31/07/2026 19:33:33] : tProtTela_Tick(0,00025)
+[31/07/2026 19:33:38] : tProtTela_Tick(0,00025)
+[31/07/2026 19:44:56] : <---------------------------------------------------->
+[31/07/2026 19:45:16] : [Info] frmMain_Load()  -> 31/07/2026 19:45:16
+[31/07/2026 19:45:19] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 19:45:20] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 19:45:20] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 19:45:21] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 19:45:22] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 19:45:23] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 19:45:25] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 19:45:26] : [Info] Login(pws) digitado -> 
+[31/07/2026 19:45:27] : [Info] Login() -> Senha incorreta ou usuário não encontrado.
+[31/07/2026 19:52:43] : <---------------------------------------------------->
+[31/07/2026 19:53:21] : [Info] frmMain_Load()  -> 31/07/2026 19:53:21
+[31/07/2026 19:53:29] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 19:53:34] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 19:53:35] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 19:53:35] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 19:53:36] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 19:53:51] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 19:57:28] : <---------------------------------------------------->
+[31/07/2026 19:57:28] : [Info] frmMain_Load()  -> 31/07/2026 19:57:28
+[31/07/2026 19:57:28] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 19:57:28] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 19:57:28] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 19:57:28] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 19:57:28] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 19:57:31] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 19:57:31] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 19:57:31] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 19:57:31] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 19:57:31] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 19:57:31] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 20:10:13] : tProtTela_Tick(1,04686666666667) -> Entrou na protecao de tela
+[31/07/2026 20:10:13] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 20:47:23] : tProtTela_Tick(1,06745) -> Entrou na protecao de tela
+[31/07/2026 20:47:23] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 21:32:46] : <---------------------------------------------------->
+[31/07/2026 21:33:52] : [Info] frmMain_Load()  -> 31/07/2026 21:33:52
+[31/07/2026 21:34:04] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 21:34:09] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 21:34:10] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 21:34:13] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 21:34:13] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 21:34:19] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 21:34:19] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 21:34:19] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 21:34:19] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 21:34:19] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 21:36:07] : <---------------------------------------------------->
+[31/07/2026 21:36:07] : [Info] frmMain_Load()  -> 31/07/2026 21:36:07
+[31/07/2026 21:36:07] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 21:36:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 21:36:07] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 21:36:07] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 21:36:07] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 21:36:10] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 21:36:10] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 21:36:10] : [Info] Login(pws) digitado -> 
+[31/07/2026 21:36:10] : [Info] Login() -> Senha incorreta ou usuário não encontrado.
+[31/07/2026 21:37:51] : <---------------------------------------------------->
+[31/07/2026 21:37:51] : [Info] frmMain_Load()  -> 31/07/2026 21:37:51
+[31/07/2026 21:37:51] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 21:37:51] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 21:37:51] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 21:37:51] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 21:37:51] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 21:37:56] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 21:37:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 21:37:56] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 21:37:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 21:37:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 21:46:35] : <---------------------------------------------------->
+[31/07/2026 21:46:35] : [Info] frmMain_Load()  -> 31/07/2026 21:46:35
+[31/07/2026 21:46:35] : [Info] Versão do leiaute -> 2.0
+[31/07/2026 21:46:35] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[31/07/2026 21:46:35] : [Warn] IniSystem(so.FolderLogoView) -> null
+[31/07/2026 21:46:35] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[31/07/2026 21:46:35] : [Info] IniciarServico() -> Service status : Running
+[31/07/2026 21:46:40] : [Info] SelectUser(user) db -> Admin
+[31/07/2026 21:46:40] : [Info] SelectUser(pws)  db -> Áäíéî
+[31/07/2026 21:46:40] : [Info] Login(pws) digitado -> Áäíéî
+[31/07/2026 21:46:40] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[31/07/2026 21:46:40] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[31/07/2026 21:49:58] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[31/07/2026 21:52:58] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 21:53:22] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[31/07/2026 21:53:42] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where EquipamentoStatus = 7  Order By EquipamentoOS  Desc
+[31/07/2026 21:53:44] : [Info] PreencheDataGrid(7) -> Total de registro(s) encontrado(s) = 1603  -  Tempo de consulta 1599 ms

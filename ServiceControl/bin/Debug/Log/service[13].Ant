@@ -1,0 +1,76 @@
+[13/12/2018 23:01:58] : <---------------------------------------------------->
+[13/12/2018 23:01:58] : [Inicio] -> 13/12/2018 23:01:58
+[13/12/2018 23:01:58] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:01:58] : [IniciarServico] -> Service status : Stopped
+[13/12/2018 23:01:59] : [IniciarServico] (Exception) - Error in starting the service [MSSQL$SQLEDTECNICA]Não é possível abrir o serviço MSSQL$SQLEDTECNICA no computador '.'.
+[13/12/2018 23:01:59] : erro na fc VerificaConfiguracao -> -3
+[13/12/2018 23:02:02] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:02:02] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:02:18] : Update_Database] (Exception) -> Erro de rede ou específico à instância ao estabelecer conexão com o SQL Server. O servidor não foi encontrado ou não estava acessível. Verifique se o nome da instância está correto e se o SQL Server está configurado para permitir conexões remotas. (provider: SQL Network Interfaces, error: 26 - Erro ao Localizar Servidor/Instância Especificada)
+[13/12/2018 23:02:18] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[13/12/2018 23:03:13] : <---------------------------------------------------->
+[13/12/2018 23:03:13] : [Inicio] -> 13/12/2018 23:03:13
+[13/12/2018 23:03:13] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:03:13] : [IniciarServico] -> Service status : Stopped
+[13/12/2018 23:03:13] : [IniciarServico] (Exception) - Error in starting the service [MSSQL$SQLEDTECNICA]Não é possível abrir o serviço MSSQL$SQLEDTECNICA no computador '.'.
+[13/12/2018 23:03:13] : erro na fc VerificaConfiguracao -> -3
+[13/12/2018 23:03:15] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:03:16] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:03:30] : Update_Database] (Exception) -> Erro de rede ou específico à instância ao estabelecer conexão com o SQL Server. O servidor não foi encontrado ou não estava acessível. Verifique se o nome da instância está correto e se o SQL Server está configurado para permitir conexões remotas. (provider: SQL Network Interfaces, error: 26 - Erro ao Localizar Servidor/Instância Especificada)
+[13/12/2018 23:03:30] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[13/12/2018 23:04:32] : <---------------------------------------------------->
+[13/12/2018 23:04:32] : [Inicio] -> 13/12/2018 23:04:32
+[13/12/2018 23:04:32] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:04:32] : [IniciarServico] -> Service status : Running
+[13/12/2018 23:04:37] : 1----------------------------------------------------------
+[13/12/2018 23:04:38] : [SelectUser] pUser->Admin
+[13/12/2018 23:04:38] : [SelectUser] pPwd ->Áäíéî
+[13/12/2018 23:04:39] : iRet - > Senha Correta
+[13/12/2018 23:04:39] : -----------------------------------------------------------
+[13/12/2018 23:04:39] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:04:39] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:04:39] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[13/12/2018 23:04:39] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[13/12/2018 23:07:15] : <---------------------------------------------------->
+[13/12/2018 23:07:15] : [Inicio] -> 13/12/2018 23:07:15
+[13/12/2018 23:07:16] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:07:16] : [IniciarServico] -> Service status : Running
+[13/12/2018 23:07:21] : 1----------------------------------------------------------
+[13/12/2018 23:07:22] : [SelectUser] pUser->Admin
+[13/12/2018 23:07:22] : [SelectUser] pPwd ->Áäíéî
+[13/12/2018 23:07:22] : iRet - > Senha Correta
+[13/12/2018 23:07:22] : -----------------------------------------------------------
+[13/12/2018 23:07:22] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:07:22] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:07:22] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[13/12/2018 23:07:22] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[13/12/2018 23:09:42] : <---------------------------------------------------->
+[13/12/2018 23:09:42] : [Inicio] -> 13/12/2018 23:09:42
+[13/12/2018 23:09:42] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:09:42] : [IniciarServico] -> Service status : Running
+[13/12/2018 23:09:50] : 1----------------------------------------------------------
+[13/12/2018 23:09:50] : [SelectUser] pUser->Admin
+[13/12/2018 23:09:50] : [SelectUser] pPwd ->Áäíéî
+[13/12/2018 23:09:50] : iRet - > Senha Correta
+[13/12/2018 23:09:50] : -----------------------------------------------------------
+[13/12/2018 23:09:50] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:09:50] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:09:51] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[13/12/2018 23:09:51] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[13/12/2018 23:11:03] : <---------------------------------------------------->
+[13/12/2018 23:11:03] : [Inicio] -> 13/12/2018 23:11:03
+[13/12/2018 23:11:03] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:11:03] : [IniciarServico] -> Service status : Running
+[13/12/2018 23:11:52] : <---------------------------------------------------->
+[13/12/2018 23:11:52] : [Inicio] -> 13/12/2018 23:11:52
+[13/12/2018 23:11:53] : [IniciarServico] -> Service: MSSQL$SQLEDTECNICA
+[13/12/2018 23:11:53] : [IniciarServico] -> Service status : Running
+[13/12/2018 23:11:57] : 1----------------------------------------------------------
+[13/12/2018 23:11:58] : [SelectUser] pUser->Admin
+[13/12/2018 23:11:58] : [SelectUser] pPwd ->Áäíéî
+[13/12/2018 23:11:58] : iRet - > Senha Correta
+[13/12/2018 23:11:58] : -----------------------------------------------------------
+[13/12/2018 23:11:58] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[13/12/2018 23:11:58] : ServiceControl - Version  1.0.4.4.121218
+[13/12/2018 23:11:58] : Update_Database] (Exception) -> Já existe um objeto com nome 'MeioPagamentoOS' no banco de dados.
+[13/12/2018 23:11:58] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]

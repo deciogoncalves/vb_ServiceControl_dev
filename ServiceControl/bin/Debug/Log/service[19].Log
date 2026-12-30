@@ -1,0 +1,11 @@
+[19/11/2026 10:44:41] : <---------------------------------------------------->
+[19/11/2026 10:44:41] : [Info] frmMain_Load()  -> 19/11/2026 10:44:41
+[19/11/2026 10:44:41] : [Info] Versão do leiaute -> 2.0
+[19/11/2026 10:44:41] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[19/11/2026 10:44:41] : [Warn] IniSystem(so.FolderLogoView) -> null
+[19/11/2026 10:44:41] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[19/11/2026 10:44:41] : [Info] IniciarServico() -> Service status : Running
+[19/11/2026 10:44:52] : [Info] SelectUser(user) db -> Admin
+[19/11/2026 10:44:52] : [Info] SelectUser(pws)  db -> Áäíéî
+[19/11/2026 10:44:52] : [Info] Login(pws) digitado -> 
+[19/11/2026 10:44:52] : [Info] Login() -> Senha incorreta ou usuário não encontrado.

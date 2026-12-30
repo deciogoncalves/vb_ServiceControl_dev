@@ -1,0 +1,16 @@
+Criada em 1999 como 'Library GPL', esta licença é basicamente a GNU GPL com apenas uma diferença: softwares proprietários podem utilizar bibliotecas sob esta licença. Isso serve para que a biblioteca cresça na comunidade, aumentando suas chances de derrubar algum eventual rival proprietário.
+Atenção para um detalhe: softwares proprietários podem rodar com ajuda destas bibliotecas, mas qualquer um que queira criar uma biblioteca embutindo código de uma sob a GNU LGPL encontrará as mesmas obrigações sociais que são impostas pela GNU GPL.
+
+Aconselha-se o uso desta licença em bibliotecas, mas apenas naquelas que têm um rival proprietário. Se sua biblioteca é única e você a disponibiliza sob a GNU GPL diretamente, funcionará como uma vantagem exclusiva dos desenvolvedores de software livre. Conselho do Stallman.
+
+Library GPL. Esta é variação da licença GPL que permite o desenvolvimento de programas de código aberto que contenham módulos proprietários.
+
+Na GPL "tradicional" todo o código do programa é aberto, isso atende bem à maioria dos projetos colaborativos. O problema é que muitas empresas possuem segredos a guardar, o que as impede de simplesmente abrir totalmente o código de seus programas.
+
+A LGPL funciona melhor nestes casos, pois permite que você desenvolva programas "semi abertos" onde parte do código do programa está disponível e o restante das funções é proporcionada por alguns binários que não possuem seu código aberto, estes binários linkados no programa no momento da compilação, de uma forma análoga às DLL's do Windows.
+
+Imagine que você tenha uma empresa que desenvolve um processador de textos no estilo do Word. Depois de algumas noites sem dormir você desenvolve um módulo revolucionário que é capaz de abrir e salvar qualquer tipo de arquivo do Office sem falhas. Isso sem dúvida é um grande diferencial para o seu produto e por isso você resolve não abrir o código fonte, afinal você desenvolveu o software sozinho e pode decidir o que fazer com ele.
+
+A LGPL funcionaria bem no seu caso, pois você poderia abrir o código do seu editor de textos para que outras pessoas possam contribuir com melhorias e correções, mas manter proprietário o módulo que lê arquivos do Office, o grande diferencial que faria as pessoas comprarem o editor ao invés de simplesmente instalar a partir do código fonte.
+
+Retirado de "http://omega.codigolivre.org.br/index.php/GNU_LGPL"

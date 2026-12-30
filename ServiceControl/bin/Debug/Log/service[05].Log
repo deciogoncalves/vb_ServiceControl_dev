@@ -1,0 +1,761 @@
+[05/08/2026 00:00:32] : <---------------------------------------------------->
+[05/08/2026 00:00:32] : [Info] frmMain_Load()  -> 05/08/2026 00:00:32
+[05/08/2026 00:00:32] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 00:00:32] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 00:00:32] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 00:00:32] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 00:00:32] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 00:00:38] : [Warn] SelectUser() ->  Usuário Não encontrado
+[05/08/2026 00:00:38] : [Info] Login(pws) digitado -> Áâïõô
+[05/08/2026 00:00:38] : [Info] Login() -> Senha incorreta ou usuário não encontrado.
+[05/08/2026 00:00:45] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 00:00:45] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 00:00:45] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 00:00:45] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 00:00:45] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 18:12:25] : <---------------------------------------------------->
+[05/08/2026 18:12:25] : [Info] frmMain_Load()  -> 05/08/2026 18:12:25
+[05/08/2026 18:12:25] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 18:12:25] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 18:12:25] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 18:12:25] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 18:12:25] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 18:12:29] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 18:12:29] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 18:12:29] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 18:12:30] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 18:12:30] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 18:18:09] : <---------------------------------------------------->
+[05/08/2026 18:18:09] : [Info] frmMain_Load()  -> 05/08/2026 18:18:09
+[05/08/2026 18:18:09] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 18:18:09] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 18:18:09] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 18:18:09] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 18:18:09] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 18:18:12] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 18:18:12] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 18:18:12] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 18:18:12] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 18:18:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 18:20:36] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:20:51] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:20:53] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:20:55] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:20:58] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:01] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:03] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:08] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:11] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:14] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 18:21:17] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 18:21:19] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1747 ms
+[05/08/2026 18:21:30] : -------------------------------------------------------------------
+[05/08/2026 18:21:30] : frmSelPrint_Load(003322)
+[05/08/2026 18:21:30] : Me.ImprimeOrcamento = True
+[05/08/2026 18:21:30] : Me.ImprimeOSCompleta = False
+[05/08/2026 18:21:30] : -------------------------------------------------------------------
+[05/08/2026 18:21:32] : LeDadosCliente (003322)
+[05/08/2026 18:21:32] : iTotalCaracter - > 100
+[05/08/2026 18:21:32] : TotalRegsTabela -> 1
+[05/08/2026 18:21:32] : MAX_PAGE_COUNT -> 0
+[05/08/2026 18:21:32] : iResto -> 4
+[05/08/2026 18:21:32] : MAX_PAGE_COUNT NEW -> 1
+[05/08/2026 18:21:34] : PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/08/2026 18:21:34] : PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource unknown Kind=FormSource], PrinterResolution=[PrinterResolution X=600 Y=600]]
+[05/08/2026 18:21:34] : width Logo Image  -> 827
+[05/08/2026 18:21:34] : height Logo Image -> 121
+[05/08/2026 18:21:35] : PageSettings.Widht -> 827
+[05/08/2026 18:21:35] : PrintPageEventArgsNomeCli_Len -> 15
+[05/08/2026 18:21:35] : PONTEIRO_LISTA_ATUAL-> 0
+[05/08/2026 18:39:22] : <---------------------------------------------------->
+[05/08/2026 18:39:22] : [Info] frmMain_Load()  -> 05/08/2026 18:39:22
+[05/08/2026 18:39:22] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 18:39:31] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 18:41:14] : <---------------------------------------------------->
+[05/08/2026 18:41:14] : [Info] frmMain_Load()  -> 05/08/2026 18:41:14
+[05/08/2026 18:41:14] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 18:41:29] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 18:42:25] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 18:42:25] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 18:42:25] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 18:42:31] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 18:42:31] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 18:42:31] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 18:42:31] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 18:42:31] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 18:44:15] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where EquipamentoStatus = 6 Or EquipamentoStatus = 8 Or EquipamentoStatus = 9 Order By EquipamentoOS  Desc
+[05/08/2026 18:44:16] : [Info] PreencheDataGrid(6) -> Total de registro(s) encontrado(s) = 95  -  Tempo de consulta 1252 ms
+[05/08/2026 18:45:06] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where EquipamentoStatus = 7  Order By EquipamentoOS  Desc
+[05/08/2026 18:45:08] : [Info] PreencheDataGrid(7) -> Total de registro(s) encontrado(s) = 1603  -  Tempo de consulta 1973 ms
+[05/08/2026 18:45:09] : -------------------------------------------------------------------
+[05/08/2026 18:45:09] : [Info] frmSelPrint_Load(003024)
+[05/08/2026 18:45:09] : [Info] Me.ImprimeOrcamento = False
+[05/08/2026 18:45:09] : [Info] Me.ImprimeOSCompleta = False
+[05/08/2026 18:45:09] : -------------------------------------------------------------------
+[05/08/2026 18:45:13] : LeDadosCliente (003024)
+[05/08/2026 18:45:13] : iTotalCaracter - > 95
+[05/08/2026 18:45:13] : TotalRegsTabela -> 1
+[05/08/2026 18:45:13] : MAX_PAGE_COUNT -> 0
+[05/08/2026 18:45:13] : iResto -> 4
+[05/08/2026 18:45:13] : MAX_PAGE_COUNT NEW -> 1
+[05/08/2026 18:45:14] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource unknown Kind=FormSource], PrinterResolution=[PrinterResolution X=600 Y=600]]
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 10
+[05/08/2026 18:45:15] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0
+[05/08/2026 19:00:55] : <---------------------------------------------------->
+[05/08/2026 19:00:55] : [Info] frmMain_Load()  -> 05/08/2026 19:00:55
+[05/08/2026 19:00:55] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:01:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:01:01] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:01:01] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:01:01] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:01:07] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:01:07] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:01:07] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:01:07] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:01:07] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:01:12] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:01:14] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1941 ms
+[05/08/2026 19:01:16] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:03:46] : <---------------------------------------------------->
+[05/08/2026 19:03:46] : [Info] frmMain_Load()  -> 05/08/2026 19:03:46
+[05/08/2026 19:03:46] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:03:46] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:03:46] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:03:46] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:03:46] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:03:50] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:03:50] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:03:50] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:03:50] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:03:50] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:03:54] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:03:55] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1731 ms
+[05/08/2026 19:03:57] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:04:25] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:05:07] : <---------------------------------------------------->
+[05/08/2026 19:05:07] : [Info] frmMain_Load()  -> 05/08/2026 19:05:07
+[05/08/2026 19:05:07] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:05:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:05:07] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:05:07] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:05:07] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:05:12] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:05:12] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:05:12] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:05:12] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:05:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:05:14] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:05:15] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1414 ms
+[05/08/2026 19:05:17] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:05:35] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:09:16] : <---------------------------------------------------->
+[05/08/2026 19:09:16] : [Info] frmMain_Load()  -> 05/08/2026 19:09:16
+[05/08/2026 19:09:16] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:09:16] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:09:16] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:09:16] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:09:16] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:09:21] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:09:21] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:09:21] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:09:22] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:09:22] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:09:23] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:09:25] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1774 ms
+[05/08/2026 19:09:27] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:10:48] : <---------------------------------------------------->
+[05/08/2026 19:10:48] : [Info] frmMain_Load()  -> 05/08/2026 19:10:48
+[05/08/2026 19:10:48] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:10:48] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:10:48] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:10:48] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:10:48] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:10:53] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:10:53] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:10:53] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:10:53] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:10:53] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:10:56] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:10:57] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1678 ms
+[05/08/2026 19:11:00] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:36:15] : <---------------------------------------------------->
+[05/08/2026 19:36:15] : [Info] frmMain_Load()  -> 05/08/2026 19:36:15
+[05/08/2026 19:36:15] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:36:15] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:36:15] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:36:15] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:36:15] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:36:19] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:36:19] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:36:19] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:36:19] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:36:19] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:36:20] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:36:22] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 584  -  Tempo de consulta 1805 ms
+[05/08/2026 19:36:24] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:38:08] : [Info] linkAtualizaStatus() => Status atual alterado para: Em manutenção
+[05/08/2026 19:38:19] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:42:29] : <---------------------------------------------------->
+[05/08/2026 19:42:29] : [Info] frmMain_Load()  -> 05/08/2026 19:42:29
+[05/08/2026 19:42:29] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:42:29] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:42:29] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:42:29] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:42:29] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:42:34] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:42:34] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:42:34] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:42:34] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:42:34] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:42:36] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:42:37] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 583  -  Tempo de consulta 1429 ms
+[05/08/2026 19:42:40] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:43:14] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:43:40] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:43:51] : [Info] linkAtualizaStatus() => Status atual alterado para: Aguardando Peças
+[05/08/2026 19:48:00] : <---------------------------------------------------->
+[05/08/2026 19:48:00] : [Info] frmMain_Load()  -> 05/08/2026 19:48:00
+[05/08/2026 19:48:00] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:48:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:48:00] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:48:00] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:48:00] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:48:05] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:48:05] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:48:05] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:48:05] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:48:05] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 19:48:07] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 19:48:09] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 582  -  Tempo de consulta 1372 ms
+[05/08/2026 19:48:11] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:48:47] : [Info] linkAtualizaStatus() => Status atual alterado para: Em manutenção
+[05/08/2026 19:49:41] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:01] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:03] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:07] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:09] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:11] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:13] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:14] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:17] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:27] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:50:32] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/08/2026 19:51:20] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Potência' ORDER BY EquipamentoOS DESC;
+[05/08/2026 19:51:22] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 58  -  Tempo de consulta 1573 ms
+[05/08/2026 19:51:28] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Potencia' ORDER BY EquipamentoOS DESC;
+[05/08/2026 19:51:28] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 17  -  Tempo de consulta 667 ms
+[05/08/2026 19:52:54] : [pExecOS_MouseUp] (exception) -> InvalidArgument=Value '0' não é um valor válido para 'index'.
+Nome do parâmetro: index
+[05/08/2026 19:59:19] : <---------------------------------------------------->
+[05/08/2026 19:59:19] : [Info] frmMain_Load()  -> 05/08/2026 19:59:19
+[05/08/2026 19:59:19] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 19:59:19] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 19:59:19] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 19:59:19] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 19:59:19] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 19:59:25] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 19:59:25] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 19:59:25] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 19:59:25] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 19:59:25] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 20:00:27] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+Where TipoEquipamento = 'Tuner' AND MarcaEquipamento = 'Gradiente' ORDER BY EquipamentoOS DESC;
+[05/08/2026 20:00:28] : [Info] PreencheDataGrid(5) -> Total de registro(s) encontrado(s) = 15  -  Tempo de consulta 557 ms
+[05/08/2026 20:10:39] : <---------------------------------------------------->
+[05/08/2026 20:10:39] : [Info] frmMain_Load()  -> 05/08/2026 20:10:39
+[05/08/2026 20:10:39] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 20:10:39] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 20:10:39] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 20:10:39] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 20:10:39] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 20:10:42] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 20:10:42] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 20:10:42] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 20:10:42] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 20:10:42] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 20:10:44] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/08/2026 20:10:46] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 581  -  Tempo de consulta 1490 ms
+[05/08/2026 20:10:51] : [Info] Backup finalizado com sucesso em -> E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\BackupDB\[dbEdTecnica] 050820262010.bak\[dbEdTecnica] 050820262010.bak
+[05/08/2026 20:13:41] : <---------------------------------------------------->
+[05/08/2026 20:13:41] : [Info] frmMain_Load()  -> 05/08/2026 20:13:41
+[05/08/2026 20:13:41] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 20:13:41] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 20:13:41] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 20:13:41] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 20:13:41] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 20:13:45] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 20:13:45] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 20:13:45] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 20:13:45] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 20:13:45] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 20:13:50] : [Info] Backup finalizado com sucesso em -> [dbEdTecnica] 050820262013.bak
+[05/08/2026 20:16:44] : <---------------------------------------------------->
+[05/08/2026 20:16:44] : [Info] frmMain_Load()  -> 05/08/2026 20:16:44
+[05/08/2026 20:16:44] : [Info] Versão do leiaute -> 2.0
+[05/08/2026 20:16:44] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/08/2026 20:16:44] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/08/2026 20:16:44] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/08/2026 20:16:44] : [Info] IniciarServico() -> Service status : Running
+[05/08/2026 20:16:47] : [Info] SelectUser(user) db -> Admin
+[05/08/2026 20:16:47] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/08/2026 20:16:47] : [Info] Login(pws) digitado -> Áäíéî
+[05/08/2026 20:16:47] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/08/2026 20:16:47] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[05/08/2026 20:16:52] : [Info] Backup finalizado com sucesso!!
+[05/08/2026 20:16:52] : [Info] Nome do arquivo de backup: [dbEdTecnica] 050820262016.bak
+[05/08/2026 20:16:52] : [Info] Caminho do arquivo de backup: E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\BackupDB\[dbEdTecnica] 050820262016.bak
+[05/10/2026 12:49:41] : <---------------------------------------------------->
+[05/10/2026 12:49:42] : [Info] frmMain_Load()  -> 05/10/2026 12:49:41
+[05/10/2026 12:49:42] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 12:49:42] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 12:49:42] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 12:49:42] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 12:49:42] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 12:49:48] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 12:49:48] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 12:49:48] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 12:49:48] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 12:49:48] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 12:49:55] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 12:49:57] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2129 ms
+[05/10/2026 12:50:02] : -------------------------------------------------------------------
+[05/10/2026 12:50:02] : [Info] frmSelPrint_Load(003316)
+[05/10/2026 12:50:02] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 12:50:02] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 12:50:02] : -------------------------------------------------------------------
+[05/10/2026 12:52:14] : <---------------------------------------------------->
+[05/10/2026 12:52:14] : [Info] frmMain_Load()  -> 05/10/2026 12:52:14
+[05/10/2026 12:52:14] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 12:52:14] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 12:52:14] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 12:52:14] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 12:52:14] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 12:52:20] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 12:52:20] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 12:52:20] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 12:52:20] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 12:52:20] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 12:52:25] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 12:52:27] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2042 ms
+[05/10/2026 12:52:32] : -------------------------------------------------------------------
+[05/10/2026 12:52:32] : [Info] frmSelPrint_Load(003316)
+[05/10/2026 12:52:32] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 12:52:32] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 12:52:32] : -------------------------------------------------------------------
+[05/10/2026 12:56:17] : <---------------------------------------------------->
+[05/10/2026 12:56:17] : [Info] frmMain_Load()  -> 05/10/2026 12:56:17
+[05/10/2026 12:56:17] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 12:56:17] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 12:56:17] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 12:56:17] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 12:56:18] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 12:56:22] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 12:56:22] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 12:56:22] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 12:56:22] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 12:56:22] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 12:56:24] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 12:56:26] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2018 ms
+[05/10/2026 12:56:31] : -------------------------------------------------------------------
+[05/10/2026 12:56:31] : [Info] frmSelPrint_Load(003316)
+[05/10/2026 12:56:31] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 12:56:31] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 12:56:31] : -------------------------------------------------------------------
+[05/10/2026 12:56:39] : [Info] pPrintPreview_MouseUp() -> (003316)
+[05/10/2026 12:56:39] : [Info] pPrintPreview_MouseUp() -> 114
+[05/10/2026 12:56:39] : TotalRegsTabela -> 1
+[05/10/2026 12:56:39] : MAX_PAGE_COUNT -> 0
+[05/10/2026 12:56:39] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 12:56:39] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 12:56:42] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 19
+[05/10/2026 12:56:43] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0
+[05/10/2026 12:59:19] : <---------------------------------------------------->
+[05/10/2026 12:59:19] : [Info] frmMain_Load()  -> 05/10/2026 12:59:19
+[05/10/2026 12:59:19] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 12:59:19] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 12:59:19] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 12:59:19] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 12:59:19] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 12:59:23] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 12:59:23] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 12:59:23] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 12:59:23] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 12:59:23] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 12:59:25] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 12:59:27] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 1999 ms
+[05/10/2026 12:59:31] : -------------------------------------------------------------------
+[05/10/2026 12:59:31] : [Info] frmSelPrint_Load(003314)
+[05/10/2026 12:59:31] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 12:59:31] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 12:59:31] : -------------------------------------------------------------------
+[05/10/2026 13:02:42] : <---------------------------------------------------->
+[05/10/2026 13:02:43] : [Info] frmMain_Load()  -> 05/10/2026 13:02:42
+[05/10/2026 13:02:43] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 13:02:43] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 13:02:43] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 13:02:43] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 13:02:43] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 13:02:49] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 13:02:49] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 13:02:49] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 13:02:49] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 13:02:49] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 13:02:51] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 13:02:53] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2041 ms
+[05/10/2026 13:02:57] : -------------------------------------------------------------------
+[05/10/2026 13:02:57] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:02:57] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:02:57] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:02:57] : -------------------------------------------------------------------
+[05/10/2026 13:02:59] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:02:59] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:02:59] : TotalRegsTabela -> 1
+[05/10/2026 13:02:59] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:02:59] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:02:59] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:03:04] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/10/2026 13:03:04] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[05/10/2026 13:03:05] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/10/2026 13:03:05] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/10/2026 13:03:05] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/10/2026 13:03:05] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 13
+[05/10/2026 13:03:05] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0
+[05/10/2026 13:04:02] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/10/2026 13:04:06] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[05/10/2026 13:08:51] : <---------------------------------------------------->
+[05/10/2026 13:08:51] : [Info] frmMain_Load()  -> 05/10/2026 13:08:51
+[05/10/2026 13:08:51] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 13:08:51] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 13:08:51] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 13:08:51] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 13:08:51] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 13:08:56] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 13:08:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 13:08:56] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 13:08:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 13:08:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 13:08:57] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 13:09:00] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2046 ms
+[05/10/2026 13:09:03] : -------------------------------------------------------------------
+[05/10/2026 13:09:03] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:09:03] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:09:03] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:09:03] : -------------------------------------------------------------------
+[05/10/2026 13:09:05] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:09:05] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:09:05] : TotalRegsTabela -> 1
+[05/10/2026 13:09:05] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:09:05] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:09:05] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:09:14] : -------------------------------------------------------------------
+[05/10/2026 13:09:14] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:09:14] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:09:14] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:09:14] : -------------------------------------------------------------------
+[05/10/2026 13:09:16] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:09:16] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:09:16] : TotalRegsTabela -> 1
+[05/10/2026 13:09:16] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:09:16] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:09:16] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:09:17] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 13
+[05/10/2026 13:09:18] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0
+[05/10/2026 13:10:28] : <---------------------------------------------------->
+[05/10/2026 13:10:28] : [Info] frmMain_Load()  -> 05/10/2026 13:10:28
+[05/10/2026 13:10:28] : [Info] Versão do leiaute -> 2.0
+[05/10/2026 13:10:28] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[05/10/2026 13:10:28] : [Warn] IniSystem(so.FolderLogoView) -> null
+[05/10/2026 13:10:28] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[05/10/2026 13:10:28] : [Info] IniciarServico() -> Service status : Running
+[05/10/2026 13:10:35] : [Info] SelectUser(user) db -> Admin
+[05/10/2026 13:10:35] : [Info] SelectUser(pws)  db -> Áäíéî
+[05/10/2026 13:10:35] : [Info] Login(pws) digitado -> Áäíéî
+[05/10/2026 13:10:35] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[05/10/2026 13:10:35] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.53.05102026
+[05/10/2026 13:10:37] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[05/10/2026 13:10:39] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 577  -  Tempo de consulta 2013 ms
+[05/10/2026 13:10:43] : -------------------------------------------------------------------
+[05/10/2026 13:10:43] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:10:43] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:10:43] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:10:43] : -------------------------------------------------------------------
+[05/10/2026 13:10:46] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:10:46] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:10:46] : TotalRegsTabela -> 1
+[05/10/2026 13:10:46] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:10:46] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:10:46] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:10:50] : -------------------------------------------------------------------
+[05/10/2026 13:10:50] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:10:50] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:10:50] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:10:50] : -------------------------------------------------------------------
+[05/10/2026 13:10:51] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:10:51] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:10:51] : TotalRegsTabela -> 1
+[05/10/2026 13:10:51] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:10:51] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:10:51] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:10:52] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 13
+[05/10/2026 13:10:53] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0
+[05/10/2026 13:10:59] : -------------------------------------------------------------------
+[05/10/2026 13:10:59] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:10:59] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:10:59] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:10:59] : -------------------------------------------------------------------
+[05/10/2026 13:13:05] : [Info] TrataRetorno(2) -> Arquivo não encontrado
+[05/10/2026 13:13:06] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[05/10/2026 13:13:36] : [Info] preencheModeloEquipamento(strQuery) -> 
+SELECT DISTINCT ModeloEquipamento 
+,tipoEquipamento 
+,MarcaEquipamento 
+FROM tbEquipamentosOS 
+INNER JOIN EquipamentoTipo 
+ON EquipamentoTipo.tbl_ID = tbEquipamentosOS.Equip_Tipo 
+INNER JOIN EquipamentoModelo 
+ON EquipamentoModelo.tbl_ID = tbEquipamentosOS.Equip_Modelo 
+INNER JOIN EquipamentoMarca 
+ON EquipamentoMarca.tbl_ID = tbEquipamentosOS.Equip_Fabricante 
+
+[05/10/2026 13:13:38] : [Info] preencheModeloEquipamento(strQuery) -> 
+SELECT DISTINCT ModeloEquipamento 
+,tipoEquipamento 
+,MarcaEquipamento 
+FROM tbEquipamentosOS 
+INNER JOIN EquipamentoTipo 
+ON EquipamentoTipo.tbl_ID = tbEquipamentosOS.Equip_Tipo 
+INNER JOIN EquipamentoModelo 
+ON EquipamentoModelo.tbl_ID = tbEquipamentosOS.Equip_Modelo 
+INNER JOIN EquipamentoMarca 
+ON EquipamentoMarca.tbl_ID = tbEquipamentosOS.Equip_Fabricante 
+WHERE TipoEquipamento  = 'Eualizador'
+ORDER By ModeloEquipamento
+[05/10/2026 13:13:43] : [Info] preencheModeloEquipamento(strQuery) -> 
+SELECT DISTINCT ModeloEquipamento 
+,tipoEquipamento 
+,MarcaEquipamento 
+FROM tbEquipamentosOS 
+INNER JOIN EquipamentoTipo 
+ON EquipamentoTipo.tbl_ID = tbEquipamentosOS.Equip_Tipo 
+INNER JOIN EquipamentoModelo 
+ON EquipamentoModelo.tbl_ID = tbEquipamentosOS.Equip_Modelo 
+INNER JOIN EquipamentoMarca 
+ON EquipamentoMarca.tbl_ID = tbEquipamentosOS.Equip_Fabricante 
+WHERE TipoEquipamento  = 'Eualizador'
+ORDER By ModeloEquipamento
+[05/10/2026 13:13:43] : [Info] preencheModeloEquipamento(strQuery) -> 
+SELECT DISTINCT ModeloEquipamento 
+,tipoEquipamento 
+,MarcaEquipamento 
+FROM tbEquipamentosOS 
+INNER JOIN EquipamentoTipo 
+ON EquipamentoTipo.tbl_ID = tbEquipamentosOS.Equip_Tipo 
+INNER JOIN EquipamentoModelo 
+ON EquipamentoModelo.tbl_ID = tbEquipamentosOS.Equip_Modelo 
+INNER JOIN EquipamentoMarca 
+ON EquipamentoMarca.tbl_ID = tbEquipamentosOS.Equip_Fabricante 
+WHERE TipoEquipamento  = 'Eualizador' AND MarcaEquipamento = 'Raveo' 
+ORDER By ModeloEquipamento
+[05/10/2026 13:14:21] : -------------------------------------------------------------------
+[05/10/2026 13:14:21] : [Info] frmSelPrint_Load(003312)
+[05/10/2026 13:14:21] : [Info] Me.ImprimeOrcamento = True
+[05/10/2026 13:14:21] : [Info] Me.ImprimeOSCompleta = False
+[05/10/2026 13:14:21] : -------------------------------------------------------------------
+[05/10/2026 13:14:22] : [Info] pPrintPreview_MouseUp() -> (003312)
+[05/10/2026 13:14:22] : [Info] pPrintPreview_MouseUp() -> 113
+[05/10/2026 13:14:22] : TotalRegsTabela -> 1
+[05/10/2026 13:14:22] : MAX_PAGE_COUNT -> 0
+[05/10/2026 13:14:22] : [Info] pPrintPreview_MouseUp() -> iResto = 4
+[05/10/2026 13:14:22] : [Info] pPrintPreview_MouseUp() -> MAX_PAGE_COUNT NEW = 1
+[05/10/2026 13:14:23] : [Info] pd_PrintPage() -> PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> width Logo Image  -> 827
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> height Logo Image -> 121
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> PageSettings.Widht -> 827
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> PrintPageEventArgsNomeCli_Len -> 13
+[05/10/2026 13:14:24] : [Info] pd_PrintPage() -> PONTEIRO_LISTA_ATUAL-> 0

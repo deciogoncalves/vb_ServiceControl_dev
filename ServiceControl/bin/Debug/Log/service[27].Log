@@ -1,0 +1,472 @@
+[2026-07-27 11:08:33] : <---------------------------------------------------->
+[2026-07-27 11:08:33] : [Info] frmMain_Load()  -> 2026-07-27 11:08:33
+[2026-07-27 11:08:33] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 11:08:33] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 11:08:33] : [IniciarServico] -> Service status : Running
+[2026-07-27 11:08:39] : ----------------------------------------------------------
+[2026-07-27 11:08:39] : [Info] SelectUser(pUser) -> Admin
+[2026-07-27 11:08:39] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-27 11:08:39] : [Info] Login() - > Senha Correta
+[2026-07-27 11:08:39] : -----------------------------------------------------------
+[2026-07-27 11:08:39] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 11:08:39] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 11:15:13] : <---------------------------------------------------->
+[2026-07-27 11:15:13] : [Info] frmMain_Load()  -> 2026-07-27 11:15:13
+[2026-07-27 11:15:13] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 11:15:13] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 11:15:13] : [IniciarServico] -> Service status : Running
+[2026-07-27 11:15:37] : ----------------------------------------------------------
+[2026-07-27 11:15:37] : [Info] SelectUser(pUser) -> Admin
+[2026-07-27 11:15:37] : [Info] SelectUser(pPwd)  -> Áäíéî
+[2026-07-27 11:15:37] : [Info] Login() - > Senha Correta
+[2026-07-27 11:15:37] : -----------------------------------------------------------
+[2026-07-27 11:15:37] : [Info] frmMain_Load() ->  OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 11:15:37] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 11:30:59] : <---------------------------------------------------->
+[2026-07-27 11:30:59] : [Info] frmMain_Load()  -> 2026-07-27 11:30:59
+[2026-07-27 11:31:00] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 11:31:00] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 11:31:00] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 11:31:05] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 11:31:05] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 11:31:05] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 11:31:05] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 11:31:05] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 13:04:53] : <---------------------------------------------------->
+[2026-07-27 13:04:53] : [Info] frmMain_Load()  -> 2026-07-27 13:04:53
+[2026-07-27 13:04:53] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 13:04:53] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 13:04:53] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 13:04:58] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 13:04:58] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 13:04:59] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 13:04:59] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 13:04:59] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 13:17:37] : <---------------------------------------------------->
+[2026-07-27 13:17:37] : [Info] frmMain_Load()  -> 2026-07-27 13:17:37
+[2026-07-27 13:17:37] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 13:17:37] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 13:17:37] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 13:17:44] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 13:17:44] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 13:17:44] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 13:17:44] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 13:17:44] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:31:35] : <---------------------------------------------------->
+[2026-07-27 15:31:35] : [Info] frmMain_Load()  -> 2026-07-27 15:31:35
+[2026-07-27 15:31:35] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 15:31:35] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 15:31:35] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 15:31:40] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 15:31:40] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 15:31:40] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 15:31:40] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 15:31:40] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:33:26] : <---------------------------------------------------->
+[2026-07-27 15:33:26] : [Info] frmMain_Load()  -> 2026-07-27 15:33:26
+[2026-07-27 15:33:26] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 15:33:26] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 15:33:26] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 15:33:30] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 15:33:30] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 15:33:30] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 15:33:30] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 15:33:30] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:38:19] : <---------------------------------------------------->
+[2026-07-27 15:38:19] : [Info] frmMain_Load()  -> 2026-07-27 15:38:19
+[2026-07-27 15:38:19] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 15:38:19] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 15:38:19] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 15:38:24] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 15:38:24] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 15:38:24] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 15:38:24] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 15:38:24] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:45:56] : <---------------------------------------------------->
+[2026-07-27 15:45:56] : [Info] frmMain_Load()  -> 2026-07-27 15:45:56
+[2026-07-27 15:45:57] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 15:45:57] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 15:45:57] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 15:46:02] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 15:46:02] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 15:46:02] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 15:46:02] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 15:46:02] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:50:59] : [Erro] SaveOS() -> Não selecionou nenhum cliente
+[2026-07-27 15:54:40] : <---------------------------------------------------->
+[2026-07-27 15:54:40] : [Info] frmMain_Load()  -> 2026-07-27 15:54:40
+[2026-07-27 15:54:40] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 15:54:40] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 15:54:40] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 15:54:54] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 15:54:54] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 15:54:54] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 15:54:54] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 15:54:54] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 15:56:38] : [Info] PreparaDataParaSQL() -> Formato da data atual: 2026-07-27
+[2026-07-27 15:56:38] : [Info] PreparaDataParaSQL() -> Formato da data após formatação: 27-07-2026
+[2026-07-27 15:56:39] : [Info] SaveOS() --> OS 003802 criada em 2026-07-27 15:56:39
+[2026-07-27 16:02:23] : [Erro] SaveOS() -> Não selecionou nenhum equipamento
+[2026-07-27 16:02:26] : [Erro] SaveOS() -> Não selecionou nenhum equipamento
+[2026-07-27 16:06:50] : <---------------------------------------------------->
+[2026-07-27 16:06:50] : [Info] frmMain_Load()  -> 2026-07-27 16:06:50
+[2026-07-27 16:06:50] : [Warn] IniSystem(so.FolderLogoView) -> null
+[2026-07-27 16:06:50] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[2026-07-27 16:06:50] : [Info] IniciarServico() -> Service status : Running
+[2026-07-27 16:06:55] : [Info] SelectUser(user) db -> Admin
+[2026-07-27 16:06:55] : [Info] SelectUser(pws)  db -> Áäíéî
+[2026-07-27 16:06:55] : [Info] Login(pws) digitado -> Áäíéî
+[2026-07-27 16:06:55] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[2026-07-27 16:06:55] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[2026-07-27 16:08:00] : [Erro] SaveOS() -> Não selecionou nenhum cliente
+[2026-07-27 16:08:20] : [Info] PreparaDataParaSQL() -> Formato da data atual: 2026-07-27
+[2026-07-27 16:08:20] : [Info] PreparaDataParaSQL() -> Formato da data após formatação: 27-07-2026
+[2026-07-27 16:08:20] : [Info] SaveOS() --> OS 003803 criada em 2026-07-27 16:08:20
+[2026-07-27 16:08:29] : -------------------------------------------------------------------
+[2026-07-27 16:08:29] : frmSelPrint_Load(003803)
+[2026-07-27 16:08:29] : Me.ImprimeOrcamento = True
+[2026-07-27 16:08:29] : Me.ImprimeOSCompleta = False
+[2026-07-27 16:08:29] : -------------------------------------------------------------------
+[2026-07-27 16:08:31] : LeDadosCliente (003803)
+[2026-07-27 16:08:31] : iTotalCaracter - > 120
+[2026-07-27 16:08:31] : TotalRegsTabela -> 1
+[2026-07-27 16:08:31] : MAX_PAGE_COUNT -> 0
+[2026-07-27 16:08:31] : iResto -> 4
+[2026-07-27 16:08:31] : MAX_PAGE_COUNT NEW -> 1
+[2026-07-27 16:08:33] : PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[2026-07-27 16:08:34] : PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[2026-07-27 16:08:34] : width Logo Image  -> 827
+[2026-07-27 16:08:34] : height Logo Image -> 121
+[2026-07-27 16:08:34] : PageSettings.Widht -> 827
+[2026-07-27 16:08:34] : PrintPageEventArgsNomeCli_Len -> 15
+[2026-07-27 16:08:34] : PONTEIRO_LISTA_ATUAL-> 0
+[2026-07-27 16:11:01] : [Erro] SaveOS() -> Não selecionou nenhum equipamento
+[27/07/2026 18:03:44] : <---------------------------------------------------->
+[27/07/2026 18:03:44] : [Info] frmMain_Load()  -> 27/07/2026 18:03:44
+[27/07/2026 18:03:44] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 18:03:44] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 18:03:44] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 18:03:49] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 18:03:49] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 18:03:49] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 18:03:49] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 18:03:49] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 18:04:25] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:04:29] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:04:31] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:04:34] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:04:36] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:05:40] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:05:42] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:06:34] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:09:01] : <---------------------------------------------------->
+[27/07/2026 18:09:01] : [Info] frmMain_Load()  -> 27/07/2026 18:09:01
+[27/07/2026 18:09:01] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 18:09:01] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 18:09:01] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 18:09:06] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 18:09:06] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 18:09:06] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 18:09:06] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 18:09:06] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 18:10:16] : [Erro] SaveOS() -> Não selecionou nenhum cliente
+[27/07/2026 18:32:59] : <---------------------------------------------------->
+[27/07/2026 18:32:59] : [Info] frmMain_Load()  -> 27/07/2026 18:32:59
+[27/07/2026 18:32:59] : ->>>>> FREE
+[27/07/2026 18:32:59] : ->>>>> 2.0
+[27/07/2026 18:32:59] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 18:32:59] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 18:32:59] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 18:33:06] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 18:33:06] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 18:33:06] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 18:33:06] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 18:33:06] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 18:35:03] : [frmLocalizaCliente] (DataGridView1) (iRet) -> Arquivo não encontrado
+[27/07/2026 18:43:58] : <---------------------------------------------------->
+[27/07/2026 18:43:58] : [Info] frmMain_Load()  -> 27/07/2026 18:43:58
+[27/07/2026 18:43:58] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 18:43:58] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 18:43:58] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 18:43:58] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 18:44:04] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 18:44:04] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 18:44:04] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 18:44:04] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 18:44:04] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 18:46:18] : <---------------------------------------------------->
+[27/07/2026 18:46:18] : [Info] frmMain_Load()  -> 27/07/2026 18:46:18
+[27/07/2026 18:46:19] : ->>> LicenseKey = FREE
+[27/07/2026 18:46:19] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 18:46:19] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 18:46:19] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 18:46:19] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 18:46:24] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 18:46:24] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 18:46:24] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 18:46:24] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 18:46:24] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 19:09:04] : <---------------------------------------------------->
+[27/07/2026 19:09:04] : [Info] frmMain_Load()  -> 27/07/2026 19:09:04
+[27/07/2026 19:09:04] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 19:09:04] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 19:09:04] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 19:09:04] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 19:09:04] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 19:09:09] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 19:09:09] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 19:09:09] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 19:09:09] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 19:09:09] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 19:13:32] : <---------------------------------------------------->
+[27/07/2026 19:13:32] : [Info] frmMain_Load()  -> 27/07/2026 19:13:32
+[27/07/2026 19:13:32] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 19:13:36] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 19:13:36] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 19:13:36] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 19:13:36] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 19:13:43] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 19:13:43] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 19:13:43] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 19:13:43] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 19:13:43] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 20:40:35] : <---------------------------------------------------->
+[27/07/2026 20:40:35] : [Info] frmMain_Load()  -> 27/07/2026 20:40:35
+[27/07/2026 20:40:35] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 20:40:38] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 20:40:38] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 20:40:38] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 20:40:38] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 20:40:44] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 20:40:44] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 20:40:44] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 20:40:44] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 20:40:44] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 20:42:15] : <---------------------------------------------------->
+[27/07/2026 20:42:15] : [Info] frmMain_Load()  -> 27/07/2026 20:42:15
+[27/07/2026 20:42:15] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 20:42:18] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 20:42:18] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 20:42:18] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 20:42:18] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 20:42:25] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 20:42:25] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 20:42:25] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 20:42:25] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 20:42:25] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 20:46:46] : <---------------------------------------------------->
+[27/07/2026 20:46:46] : [Info] frmMain_Load()  -> 27/07/2026 20:46:46
+[27/07/2026 20:46:46] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 20:46:48] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 20:46:48] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 20:46:48] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 20:46:48] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 20:46:54] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 20:46:54] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 20:46:54] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 20:46:54] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 20:46:54] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 20:52:17] : <---------------------------------------------------->
+[27/07/2026 20:52:17] : [Info] frmMain_Load()  -> 27/07/2026 20:52:17
+[27/07/2026 20:52:17] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 20:52:20] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 20:52:20] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 20:52:20] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 20:52:20] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 20:52:26] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 20:52:26] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 20:52:26] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 20:52:26] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 20:52:26] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 20:54:20] : <---------------------------------------------------->
+[27/07/2026 20:54:20] : [Info] frmMain_Load()  -> 27/07/2026 20:54:20
+[27/07/2026 20:54:20] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 20:54:23] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 20:54:23] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 20:54:23] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 20:54:23] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 20:54:28] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 20:54:28] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 20:54:28] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 20:54:28] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 20:54:28] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 21:00:06] : <---------------------------------------------------->
+[27/07/2026 21:00:06] : [Info] frmMain_Load()  -> 27/07/2026 21:00:06
+[27/07/2026 21:00:06] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 21:00:08] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 21:00:08] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 21:00:08] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 21:00:08] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 21:00:14] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 21:00:14] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 21:00:14] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 21:00:14] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 21:00:14] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 21:04:00] : <---------------------------------------------------->
+[27/07/2026 21:04:00] : [Info] frmMain_Load()  -> 27/07/2026 21:04:00
+[27/07/2026 21:04:00] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 21:04:03] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 21:04:03] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 21:04:03] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 21:04:03] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 21:04:09] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 21:04:09] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 21:04:09] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 21:04:09] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 21:04:09] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 21:07:24] : <---------------------------------------------------->
+[27/07/2026 21:07:24] : [Info] frmMain_Load()  -> 27/07/2026 21:07:24
+[27/07/2026 21:07:24] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 21:07:27] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 21:07:27] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 21:07:27] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 21:07:27] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 21:07:33] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 21:07:33] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 21:07:33] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 21:07:33] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 21:07:33] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 21:16:06] : <---------------------------------------------------->
+[27/07/2026 21:16:06] : [Info] frmMain_Load()  -> 27/07/2026 21:16:06
+[27/07/2026 21:16:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 21:16:10] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 21:16:10] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 21:16:10] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 21:16:10] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 21:16:15] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 21:16:15] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 21:16:15] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 21:16:15] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 21:16:15] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:04:56] : <---------------------------------------------------->
+[27/07/2026 22:04:56] : [Info] frmMain_Load()  -> 27/07/2026 22:04:56
+[27/07/2026 22:04:56] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:04:59] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:04:59] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:04:59] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:04:59] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:05:05] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:05:05] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:05:05] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:05:05] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:05:05] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:07:23] : <---------------------------------------------------->
+[27/07/2026 22:07:23] : [Info] frmMain_Load()  -> 27/07/2026 22:07:23
+[27/07/2026 22:07:23] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:07:26] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:07:26] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:07:26] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:07:26] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:07:32] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:07:32] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:07:32] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:07:32] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:07:32] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:15:01] : <---------------------------------------------------->
+[27/07/2026 22:15:01] : [Info] frmMain_Load()  -> 27/07/2026 22:15:01
+[27/07/2026 22:15:02] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:15:04] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:15:04] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:15:04] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:15:04] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:15:10] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:15:10] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:15:10] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:15:10] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:15:10] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:20:11] : <---------------------------------------------------->
+[27/07/2026 22:20:11] : [Info] frmMain_Load()  -> 27/07/2026 22:20:11
+[27/07/2026 22:20:11] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:20:13] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:20:13] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:20:13] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:20:13] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:20:19] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:20:19] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:20:19] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:20:19] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:20:19] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:29:07] : <---------------------------------------------------->
+[27/07/2026 22:29:07] : [Info] frmMain_Load()  -> 27/07/2026 22:29:07
+[27/07/2026 22:29:07] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:29:10] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:29:10] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:29:10] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:29:10] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:29:17] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:29:17] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:29:17] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:29:17] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:29:17] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:30:10] : <---------------------------------------------------->
+[27/07/2026 22:30:10] : [Info] frmMain_Load()  -> 27/07/2026 22:30:10
+[27/07/2026 22:30:10] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:30:12] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:30:12] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:30:12] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:30:12] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:30:18] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:30:18] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:30:18] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:30:18] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:30:18] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:31:51] : <---------------------------------------------------->
+[27/07/2026 22:31:51] : [Info] frmMain_Load()  -> 27/07/2026 22:31:51
+[27/07/2026 22:31:51] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:31:53] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:31:53] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:31:53] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:31:53] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:32:00] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:32:00] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:32:00] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:32:00] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:32:00] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:40:02] : <---------------------------------------------------->
+[27/07/2026 22:40:02] : [Info] frmMain_Load()  -> 27/07/2026 22:40:02
+[27/07/2026 22:40:03] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:40:05] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:40:05] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:40:05] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:40:05] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:40:11] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:40:11] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:40:11] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:40:12] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:40:12] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:40:15] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:16] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:17] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:18] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:19] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:19] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:19] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:21] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:21] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:40:22] : [PreencheListView] (Exception) -> A conversão da cadeia de caracteres 'D5' no tipo 'Integer' não é válida.
+[27/07/2026 22:46:12] : <---------------------------------------------------->
+[27/07/2026 22:46:12] : [Info] frmMain_Load()  -> 27/07/2026 22:46:12
+[27/07/2026 22:46:12] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:46:14] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:46:14] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:46:14] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:46:14] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:46:20] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:46:20] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:46:20] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:46:20] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:46:20] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[27/07/2026 22:49:20] : [frmGerenciarTarefas] (PreencheListView) (Exception) -> Não é possível adicionar nenhuma linha a um controle DataGridView que não tenha colunas. Primeiro, é necessário adicionar colunas.
+------------------
+[27/07/2026 22:54:48] : <---------------------------------------------------->
+[27/07/2026 22:54:48] : [Info] frmMain_Load()  -> 27/07/2026 22:54:48
+[27/07/2026 22:54:48] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[27/07/2026 22:54:50] : [Info] Versão do leiaute -> 2.0
+[27/07/2026 22:54:50] : [Warn] IniSystem(so.FolderLogoView) -> null
+[27/07/2026 22:54:50] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[27/07/2026 22:54:50] : [Info] IniciarServico() -> Service status : Running
+[27/07/2026 22:54:56] : [Info] SelectUser(user) db -> Admin
+[27/07/2026 22:54:56] : [Info] SelectUser(pws)  db -> Áäíéî
+[27/07/2026 22:54:56] : [Info] Login(pws) digitado -> Áäíéî
+[27/07/2026 22:54:56] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[27/07/2026 22:54:56] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026

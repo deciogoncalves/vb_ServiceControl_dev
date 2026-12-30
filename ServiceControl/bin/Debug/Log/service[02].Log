@@ -1,0 +1,35 @@
+[02/12/2020 11:07:32] : <---------------------------------------------------->
+[02/12/2020 11:07:32] : [Inicio] -> 02/12/2020 11:07:32
+[02/12/2020 11:07:32] : [IniSystem]-> Licença Inválida para este computador
+[02/12/2020 11:07:32] : [VerificaConfiguracao] (IniSystem) Licença inválida. Solicite uma licença para este terminal.
+[02/12/2020 11:07:33] : erro na fc VerificaConfiguracao -> 05
+[02/12/2020 11:07:45] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[02/12/2020 11:07:45] : ServiceControl - Version  1.0.4.51.29032020
+[02/12/2020 11:07:50] : [frmConfig.IniForm] (exception) -> Valor não pode ser nulo.
+Nome do parâmetro: path
+[02/12/2020 11:07:50] : [frmConfig_Load] (Exception) -> A propriedade ConnectionString não foi inicializada.
+[02/08/2026 23:15:55] : <---------------------------------------------------->
+[02/08/2026 23:15:55] : [Info] frmMain_Load()  -> 02/08/2026 23:15:55
+[02/08/2026 23:15:55] : [Info] Versão do leiaute -> 2.0
+[02/08/2026 23:15:55] : [info] LicenseKey = 444543494F20474F4E43414C564553-FREE
+[02/08/2026 23:15:55] : [Warn] IniSystem(so.FolderLogoView) -> null
+[02/08/2026 23:15:55] : [Info] IniciarServico() -> Service: MSSQL$SQLEXPRESS
+[02/08/2026 23:15:55] : [Info] IniciarServico() -> Service status : Running
+[02/08/2026 23:16:08] : [Info] SelectUser(user) db -> Admin
+[02/08/2026 23:16:08] : [Info] SelectUser(pws)  db -> Áäíéî
+[02/08/2026 23:16:08] : [Info] Login(pws) digitado -> Áäíéî
+[02/08/2026 23:16:08] : [Info] frmMain_Load() -> OS Version Microsoft Windows NT 6.2.9200.0
+[02/08/2026 23:16:08] : [Info] frmMain_Load() -> ServiceControl - Version  1.0.4.52.25072026
+[02/08/2026 23:16:09] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[02/08/2026 23:16:42] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[02/08/2026 23:16:48] : [Info] frmNewAbout_Load() -> Entrou na proteção de tela
+[02/08/2026 23:17:02] : [Info] PreencheDataGrid(Query) -> 
+SELECT DISTINCT * From tbEquipamentosOS 
+INNER JOIN EquipamentoMarca ON (tbEquipamentosOS.Equip_Fabricante = EquipamentoMarca.tbl_ID) 
+INNER JOIN tbCliente ON (tbEquipamentosOS.ClienteID = tbCliente.ClienteCodigoInterno ) 
+INNER JOIN EquipamentoModelo ON (tbEquipamentosOS.Equip_Modelo =  EquipamentoModelo.tbl_ID) 
+INNER JOIN EquipamentoTipo ON (tbEquipamentosOS.Equip_Tipo = EquipamentoTipo.tbl_ID) 
+INNER JOIN EquipamentoStatusDescricao on (tbEquipamentosOS.EquipamentoStatus = EquipamentoStatusDescricao.EquipamentoStatusCod)
+ Where EquipamentoStatus = 1  Order By EquipamentoOS  Desc
+[02/08/2026 23:17:03] : [Info] PreencheDataGrid(1) -> Total de registro(s) encontrado(s) = 586  -  Tempo de consulta 1351 ms
+[02/08/2026 23:17:31] : [Erro] SaveOS() -> Não selecionou nenhum cliente

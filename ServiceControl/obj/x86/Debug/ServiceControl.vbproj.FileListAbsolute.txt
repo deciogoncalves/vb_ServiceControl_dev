@@ -1,0 +1,283 @@
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.pdb
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.xml
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMain.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.Resources.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbproj.GenerateResource.Cache
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.xml
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbprojResolveAssemblyReference.cache
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeCliente.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmOSentrada.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmWebCam.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaCliente.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeUsuario.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmConfig.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogin.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMensagemIni.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmExecutaOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroFornecedor.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaFonecedor.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmFecharOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoque.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoqueView.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrint.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.AboutBox1.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.manifest
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.application
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.TrustInfo.xml
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe.manifest
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.application
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmGerenciarTarefas.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateUser.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateFornecedor.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateCliente.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.ffrmConfigMenu.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfo.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfoServicosOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleFinanceiro.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmRelatorioView.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmSelPrint.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmToolStripDemo.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintListaOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintCli.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogoImpressaoView.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmBackupDataBase.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmImprimeEtiquetaOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEstoque.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\Zen.Barcode.Core.dll
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEtiqIdentOS.resources
+C:\Desenvolvimento\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.config
+Z:\backup_hd_ssd120gb\Install EdTecnica\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.config
+Z:\backup_hd_ssd120gb\Install EdTecnica\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe
+Z:\backup_hd_ssd120gb\Install EdTecnica\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.xml
+Z:\backup_hd_ssd120gb\Install EdTecnica\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.config
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.xml
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.manifest
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.application
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.pdb
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\ServiceControl.xml
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\bin\Debug\Zen.Barcode.Core.dll
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbprojResolveAssemblyReference.cache
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.AboutBox1.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.ffrmConfigMenu.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmBackupDataBase.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeCliente.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeUsuario.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroFornecedor.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmConfig.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoque.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoqueView.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleFinanceiro.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmExecutaOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmFecharOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmGerenciarTarefas.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEtiqIdentOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEstoque.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmImprimeEtiquetaOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfo.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfoServicosOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaCliente.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaFonecedor.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogin.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogoImpressaoView.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMain.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMensagemIni.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmOSentrada.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrint.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintCli.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintListaOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmRelatorioView.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmSelPrint.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmToolStripDemo.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateCliente.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateFornecedor.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateOS.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateUser.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmWebCam.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.Resources.resources
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbproj.GenerateResource.Cache
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.TrustInfo.xml
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe.manifest
+C:\SWT-Controle de Manutenção de Computadores\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.application
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.config
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.xml
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.manifest
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.application
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.pdb
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.xml
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbprojResolveAssemblyReference.cache
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.AboutBox1.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.ffrmConfigMenu.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmBackupDataBase.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeCliente.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeUsuario.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroFornecedor.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmConfig.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoque.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoqueView.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmControleFinanceiro.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmExecutaOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmFecharOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmGerenciarTarefas.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEtiqIdentOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEstoque.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmImprimeEtiquetaOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfo.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmInfoServicosOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaCliente.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaFonecedor.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogin.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmLogoImpressaoView.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMain.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmMensagemIni.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmOSentrada.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrint.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintCli.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintListaOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmRelatorioView.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmSelPrint.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmToolStripDemo.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateCliente.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateFornecedor.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateOS.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateUser.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.frmWebCam.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.Resources.resources
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.vbproj.GenerateResource.Cache
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.TrustInfo.xml
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe.manifest
+C:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.application
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\bin\Debug\ServiceControl.exe.config
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.exe
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.xml
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl-1.0.4.51.29032020\ServiceControl\bin\Debug\ServiceControl.exe.config
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl-1.0.4.51.29032020\ServiceControl\obj\x86\Debug\ServiceControl.exe
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl-1.0.4.51.29032020\ServiceControl\obj\x86\Debug\ServiceControl.xml
+D:\MinGW\source_windows\Visual Studio 2010\ServiceControl-1.0.4.51.29032020\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.exe.config
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.exe
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.xml
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.exe.manifest
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.application
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.exe
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.pdb
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\ServiceControl.xml
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.vbprojResolveAssemblyReference.cache
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.AboutBox1.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.ffrmConfigMenu.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmBackupDataBase.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeCliente.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeUsuario.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroFornecedor.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmConfig.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoque.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoqueView.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmControleFinanceiro.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmExecutaOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmFecharOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmGerenciarTarefas.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEtiqIdentOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEstoque.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmImprimeEtiquetaOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmInfo.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmInfoServicosOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaCliente.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaFonecedor.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmLogin.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmLogoImpressaoView.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmMain.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmMensagemIni.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmOSentrada.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPrint.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintCli.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintListaOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmRelatorioView.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmSelPrint.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmToolStripDemo.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateCliente.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateFornecedor.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateOS.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateUser.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmWebCam.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.Resources.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.vbproj.GenerateResource.Cache
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.TrustInfo.xml
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.exe.manifest
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.application
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmAddModelo.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmAddFabricante.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmAddEquipamento.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmPesquisaAvancada.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmNewAbout.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmAbout2.resources
+E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\obj\x86\Debug\ServiceControl.frmMsgFecharOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.exe.config
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.exe
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.xml
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.pdb
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.exe.manifest
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.application
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.exe
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.pdb
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\bin\Debug\ServiceControl.xml
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.vbprojResolveAssemblyReference.cache
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.AboutBox1.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.ffrmConfigMenu.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmAbout2.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmAddEquipamento.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmAddFabricante.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmAddModelo.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmBackupDataBase.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeCliente.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroDeUsuario.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmCadastroFornecedor.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmConfig.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoque.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmControleEstoqueView.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmControleFinanceiro.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmExecutaOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmFecharOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmGerenciarTarefas.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmMsgFecharOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmNewAbout.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPesquisaAvancada.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEtiqIdentOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintEstoque.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmImprimeEtiquetaOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmInfo.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmInfoServicosOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaCliente.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmLocalizaFonecedor.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmLogin.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmLogoImpressaoView.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmMain.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmMensagemIni.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmOSentrada.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPrint.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintCli.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmPrintListaOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmRelatorioView.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmSelPrint.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmToolStripDemo.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateCliente.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateFornecedor.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateOS.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmUpdateUser.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.frmWebCam.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.Resources.resources
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.vbproj.GenerateResource.Cache
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.TrustInfo.xml
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.exe.manifest
+E:\Developer\vb-projeto_ed-tecnica\vb_ServiceControl_dev\ServiceControl\obj\x86\Debug\ServiceControl.application

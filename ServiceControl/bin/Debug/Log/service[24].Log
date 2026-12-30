@@ -1,0 +1,69 @@
+[24/03/2020 17:15:12] : <---------------------------------------------------->
+[24/03/2020 17:15:12] : [Inicio] -> 24/03/2020 17:15:12
+[24/03/2020 17:15:12] : [IniSystem]-> Licença Inválida para este computador
+[24/03/2020 17:15:12] : [VerificaConfiguracao] (IniSystem) Licença inválida. Solicite uma licença para este terminal.
+[24/03/2020 17:15:12] : erro na fc VerificaConfiguracao -> 5
+[24/03/2020 17:15:14] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[24/03/2020 17:15:14] : ServiceControl - Version  1.0.4.4.121218
+[24/03/2020 17:15:14] : Update_Database] (Exception) -> A propriedade ConnectionString não foi inicializada.
+[24/03/2020 17:15:14] : Query ->  CREATE TABLE MeioPagamentoOS([MP_ID] [int] IDENTITY(1,1) NOT NULL,[MPID] [int] NOT NULL,[MPNumeroOS] [varchar](15) NOT NULL,[DataPagamento] [date] NOT NULL,[ValorOS] [money] NULL) ON [PRIMARY]
+[24/07/2026 18:30:11] : <---------------------------------------------------->
+[24/07/2026 18:30:11] : [Inicio] -> 24/07/2026 18:30:11
+[24/07/2026 18:30:11] : [IniSystem]-> Licença não encontrada
+[24/07/2026 18:32:14] : [frmConfig.IniForm] (exception) -> Valor não pode ser nulo.
+Nome do parâmetro: path
+[24/07/2026 18:32:15] : [frmConfig_Load] (Exception) -> A propriedade ConnectionString não foi inicializada.
+[24/07/2026 18:32:42] : [LinkLabel1] ->  Call CopyFile(E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\Figuras\Logo_Modelo - 490x62.png || E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\Figuras\Logo_Modelo - 490x62.png)
+[24/07/2026 18:33:08] : [CopyFile] -> Sucesso ao copiar o arquivo E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\Figuras\Logo_Modelo_principal.png
+[24/07/2026 18:33:17] : [CopyFile] -> Sucesso ao copiar o arquivo E:\DEVELOPER\Projeto EdTecnica\src_ServiceControl-1.0.4.5x\ServiceControl\bin\Debug\Figuras\Logo_Modelo - 490x62.png.old_logo_01
+[24/07/2026 18:36:51] : [frmConfig] -> Gravou INI com sucesso
+[24/07/2026 18:36:56] : [InsertIntoSerialKey] (exception) -> paramêtro entrada: 1794638097||941CFFEF3C465F147918FB043A6622B2
+[24/07/2026 18:36:56] : [InsertIntoSerialKey] (exception) -> Err description: A propriedade ConnectionString não foi inicializada.
+[24/07/2026 18:36:56] : [InsertIntoSerialKey] (exception) -> Conn String: Insert into SerialKey(SW_Serial_PC, SW_Numero_Serie) values ('1794638097','941CFFEF3C465F147918FB043A6622B2')
+[24/07/2026 18:37:23] : [VerificaConfiguracao] (IniSystem) Licença do Software não foi encontrada
+[24/07/2026 18:37:23] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[24/07/2026 18:37:23] : ServiceControl - Version  1.0.4.51.29032020
+[24/07/2026 18:37:32] : <---------------------------------------------------->
+[24/07/2026 18:37:32] : [Inicio] -> 24/07/2026 18:37:32
+[24/07/2026 18:37:32] : so.FolderLogoView = null
+[24/07/2026 18:37:32] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[24/07/2026 18:37:32] : [IniciarServico] -> Service status : Running
+[24/07/2026 18:37:44] : 1----------------------------------------------------------
+[24/07/2026 18:37:44] : [SelectUser] pUser->Admin
+[24/07/2026 18:37:44] : [SelectUser] pPwd ->Áäíéî
+[24/07/2026 18:37:44] : iRet - > Senha Correta
+[24/07/2026 18:37:44] : -----------------------------------------------------------
+[24/07/2026 18:37:44] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[24/07/2026 18:37:44] : ServiceControl - Version  1.0.4.51.29032020
+[24/07/2026 18:38:52] : -------------------------------------------------------------------
+[24/07/2026 18:38:52] : frmSelPrint_Load(003324)
+[24/07/2026 18:38:52] : Me.ImprimeOrcamento = True
+[24/07/2026 18:38:52] : Me.ImprimeOSCompleta = False
+[24/07/2026 18:38:52] : -------------------------------------------------------------------
+[24/07/2026 18:38:55] : LeDadosCliente (003324)
+[24/07/2026 18:38:55] : iTotalCaracter - > 105
+[24/07/2026 18:38:55] : TotalRegsTabela -> 1
+[24/07/2026 18:38:55] : MAX_PAGE_COUNT -> 0
+[24/07/2026 18:38:55] : iResto -> 4
+[24/07/2026 18:38:55] : MAX_PAGE_COUNT NEW -> 1
+[24/07/2026 18:38:56] : PageBounds -> {X=0,Y=0,Width=827,Height=1169}
+[24/07/2026 18:38:57] : PageSettings -> [PageSettings: Color=True, Landscape=False, Margins=[Margins Left=100 Right=100 Top=100 Bottom=100], PaperSize=[PaperSize A4 (210 x 297 mm) Kind=A4 Height=1169 Width=827], PaperSource=[PaperSource Alimentação posterior Kind=Custom], PrinterResolution=[PrinterResolution X=720 Y=720]]
+[24/07/2026 18:38:57] : width Logo Image  -> 827
+[24/07/2026 18:38:57] : height Logo Image -> 121
+[24/07/2026 18:38:58] : PageSettings.Widht -> 827
+[24/07/2026 18:38:58] : PrintPageEventArgsNomeCli_Len -> 15
+[24/07/2026 18:38:58] : PONTEIRO_LISTA_ATUAL-> 0
+[24/07/2026 19:15:16] : <---------------------------------------------------->
+[24/07/2026 19:15:16] : [Inicio] -> 24/07/2026 19:15:16
+[24/07/2026 19:15:16] : so.FolderLogoView = null
+[24/07/2026 19:15:16] : [IniciarServico] -> Service: MSSQL$SQLEXPRESS
+[24/07/2026 19:15:16] : [IniciarServico] -> Service status : Running
+[24/07/2026 19:16:11] : 1----------------------------------------------------------
+[24/07/2026 19:16:12] : [SelectUser] pUser->Admin
+[24/07/2026 19:16:12] : [SelectUser] pPwd ->Áäíéî
+[24/07/2026 19:16:12] : iRet - > Senha Correta
+[24/07/2026 19:16:12] : -----------------------------------------------------------
+[24/07/2026 19:16:12] : OS Version -> Microsoft Windows NT 6.2.9200.0
+[24/07/2026 19:16:12] : ServiceControl - Version  1.0.4.51.29032020
+[24/07/2026 19:16:21] : [Info] PreparaDataParaSQL() -> Formato da data atual: 24/07/2026
+[24/07/2026 19:16:21] : [Info] PreparaDataParaSQL() -> Formato da data após formatação: 2026-07-24 19:16:21
